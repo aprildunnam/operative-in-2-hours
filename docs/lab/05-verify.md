@@ -1,8 +1,54 @@
-# 5. Verify and debrief
+# Optional record and scope checks
 
-<div class="timebox">10 minutes · Lab clock 95–105 · Selected Mission 05 checks</div>
+<div class="timebox">Optional · Outside the 105-minute core · Source Modules 01, 02, and 05</div>
 
-**Outcome:** evidence that repeated intake reuses the Candidate and an unknown identifier does not produce a fabricated application.
+The core deliberately skips these additional tests and manual Power Apps inspections. Use them after the session or during facilitator rehearsal. Original screenshots may show different record numbers/counts; compare against your own baseline.
+
+## Scope and live-read probes {#scope-and-live-reads}
+
+1. In **Hiring Agent → Preview → New chat**, ask `What can you help me with?` and check its configured scope. Your completed workshop agent also supports connected briefings and local document generation.
+
+    ![Agent Academy: initial Hiring Agent scope response](../public/images/m01-1-3-8-hiring-agent-scope-preview.png)
+
+1. In another new chat, ask for a chicken curry recipe. Confirm it declines unrelated work.
+
+    ![Agent Academy: unrelated request declined](../public/images/m01-1-3-9-hiring-agent-refusal.png)
+
+1. Open a new Preview conversation for a live Dataverse query.
+
+    ![Agent Academy: Hiring Agent Preview](../public/images/m02-2-3-1-build-07-preview.png)
+
+1. Ask `Use Dataverse to list active Job Roles with their real role numbers and titles.` Review the requested read permission.
+
+    ![Agent Academy: live MCP test request](../public/images/m02-2-3-2-build-08-mcp-test.png)
+
+1. Compare the result to your five imported roles. A fluent response without a tool read is not proof of data access.
+
+    ![Agent Academy: live Dataverse role results](../public/images/m02-2-3-3-build-09-mcp-result.png)
+
+1. Ask for the Developer role's live criteria and weights, using its actual number rather than copying `J1004`. Confirm five criteria totaling 100%.
+
+    ![Agent Academy: live Developer criteria; J1004 is the source example](../public/images/m02-2-3-4-build-41-j1004-criteria.png)
+
+## Manual record inspection {#manual-record-inspection}
+
+These are the Power Apps detours removed from the core. They are useful for deeper validation, not required between each useful agent task.
+
+1. Before an optional intake run, open **Hiring Hub** and record the actual Candidate and Resume baseline. Do not delete existing records to match an image.
+
+    ![Agent Academy: starting intake baseline](../public/images/m05-5-1-1-intake-baseline-grid.png)
+
+1. After a successful intake, open **Resumes**, refresh, and inspect the created Resume's Candidate lookup and source fields.
+
+    ![Agent Academy: Resume linked to the saved Candidate](../public/images/m05-5-1-5-resumes-grid.png)
+
+1. After creating the core application, open **Job Applications** and compare its Candidate, Resume, and Role lookups with the actual reported IDs. Expect **one** application from the core, not the source screenshot's two.
+
+    ![Agent Academy: saved Job Applications grid; source creates two applications](../public/images/m05-5-5-5-job-applications-grid.png)
+
+1. Optionally ask the Hiring Agent to list that Candidate's applications and compare with the grid. This is the extra readback prompt removed from the core.
+
+    ![Agent Academy: listing saved applications; the workshop core creates one](../public/images/m05-5-5-6-applications-created.png)
 
 ## Check Candidate deduplication {#check-deduplication}
 
@@ -56,9 +102,9 @@ In a clean run this leaves **one Candidate and two Resumes**. Candidate identity
 | What authorizes an application? | Explicit user confirmation of a specific role, never the ranking itself. |
 | What is still missing for production? | Formal evaluations, authorization review, privacy/retention controls, validation of fairness, monitoring, and human governance. |
 
-**You completed the shortened ESPC workshop—not the full Agent Academy Operative course.**
+Completing these checks does **not** complete the full Agent Academy Operative course.
 
-Continue with [extensions and the original course](../extensions). The full course adds connected specialists, safety controls, Python document skills, workflows, human review, scheduling, publishing, and monitoring.
+Continue with [extensions and the original course](../extensions). The full course adds deeper authoring, safety controls, evaluations, workflows, human review, publishing, and monitoring beyond the fast-track slice.
 
 ## Leave your environment tidy {#cleanup}
 
@@ -66,7 +112,8 @@ Keep the environment if you plan to continue Agent Academy. Otherwise, follow yo
 
 1. Identify the exact test records you created by their real numbers.
 1. In Hiring Hub, remove only your test Job Applications, then test Resumes, then test Candidates, respecting relationship constraints.
-1. If retiring the agent, locate **your workshop Hiring Agent** and use its delete command only after confirming you no longer need it.
+1. Cancel the specific controlled test meeting through your normal calendar process, sending the cancellation to its attendee.
+1. If retiring the agents, locate **your workshop Hiring Agent and Interview Agent** and use their delete commands only after confirming you no longer need them.
 1. Remove workshop-only connections only if no other app or agent uses them.
 
 Do not delete a shared environment, bulk-remove other people's records, or delete the Operative solution casually: removing an unmanaged solution is not a reliable way to remove all its components or data. Ask your environment administrator if full teardown is needed.

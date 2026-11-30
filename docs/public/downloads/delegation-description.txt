@@ -1,0 +1,6 @@
+Use ONLY to prepare interviewers for a specific candidate and role: tailored
+interview questions and an interviewer briefing grounded in hiring data.
+Do NOT use for document or file generation, interview-prep packs, requests
+handled by local skills, general listing/counting/searching, matching or
+scoring candidates against roles, or creating/updating records. The Hiring
+Agent handles those with its own skills and tools.

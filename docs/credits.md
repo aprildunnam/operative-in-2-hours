@@ -12,19 +12,28 @@ The upstream repository is [microsoft/agent-academy](https://github.com/microsof
 | --- | --- |
 | `docs/operative-nextgen/01-get-started/index.md` | Foundation import and agent identity procedure |
 | `docs/operative-nextgen/02-instructions-skills-dataverse-mcp/index.md` | Intake procedure, MCP setup, preview/evaluation concepts |
+| `docs/operative-nextgen/03-connected-agent/index.md` | Published specialist, Maker read-only connection, delegation |
 | `docs/operative-nextgen/05-intake-matching-applications/index.md` | Matching/application procedures and verification scenarios |
+| `docs/operative-nextgen/06-document-skill/index.md` | Reference-skill lane, routing, document generation; optional full authoring |
+| `docs/operative-nextgen/10-work-iq-scheduling/index.md` | People/Calendar configuration, supervised internal scheduling |
+| `docs/operative-nextgen/06-document-skill/interview-prep-document-skill.zip` | Unmodified reference Python skill ZIP |
+| `docs/operative-nextgen/06-document-skill/skill/interview_input.sample.json` and `skill/interview_prep.sample.docx` | Unmodified optional input/output examples |
 | `docs/operative-nextgen/01-get-started/assets/Operative_3_0_0_0.zip` | Unmodified solution in downloads |
 | `docs/operative-nextgen/01-get-started/assets/sample-data/*.csv` | Two unmodified seed files in downloads |
 | `docs/operative/test-data/resumes/AVERY EXAMPLE (FICTITIOUS).pdf` | Unmodified core fictional resume |
 | `docs/operative/test-data/resumes/TAYLOR TESTPERSON (FICTITIOUS).pdf` | Unmodified optional fictional resume |
-| `docs/operative-nextgen/{01-get-started,02-instructions-skills-dataverse-mcp,05-intake-matching-applications}/assets/*.png` | All 95 images referenced by the three original labs, unmodified with original filenames retained |
+| `docs/operative-nextgen/{01-get-started,02-instructions-skills-dataverse-mcp,03-connected-agent,05-intake-matching-applications,06-document-skill,10-work-iq-scheduling}/assets/*.png` | All 162 images referenced by the six original labs, unmodified with original filenames retained |
 
 ## What changed {#what-changed}
 
-- Reorganized selected content into a **105-minute core** and separate extensions; original published time was 155 minutes.
-- Kept attendee-performed solution import, publishing of customizations, both CSV imports, three skills, and live record verification.
-- Reduced the core to Avery, one confirmed role/application, one repeat-intake check, and one not-found check.
-- Removed promises of an Interview Agent from the workshop's agent instructions; no hidden dependency on Missions 03–04.
+- Reorganized six modules into seven chapters with a **105-minute target**, versus the original **275 minutes**. The target is aggressive and not classroom-timed.
+- Kept attendee-performed solution import, publication of customizations, both CSV imports, two agents, three text skills, and one uploaded Python skill.
+- Reduced the core to one delegated briefing, Avery intake, one weighted match, one confirmed application, one Word document, and one confirmed internal test meeting.
+- Removed repeat intake, not-found, repeated Power Apps record checks, saved evaluations, extra document/calendar runs, and Skill Builder authoring from the core.
+- Used Module 6's explicitly supported reference ZIP instead of authoring Python in-session.
+- Configured the final narrow delegation description upfront; kept document generation local and calendar consent in the specialist's own Preview.
+- Added essential read-only, fairness, privacy, and untrusted-content instructions where the full Module 4 exercises are omitted.
+- Disclosed the specialist Maker-connection permission boundary and new Work IQ/internal test-mailbox prerequisites.
 - Supplied copy/paste procedures and scoped descriptions rather than lengthy in-room authoring.
 - Added missing/ambiguous name/email and multiple-Candidate-match stop conditions to intake.
 - Bounded generated-number re-reads and clarified timeout/partial-write reporting and no blind write retries.
@@ -32,9 +41,9 @@ The upstream repository is [microsoft/agent-academy](https://github.com/microsof
 - Added Candidate/Resume relationship verification before application creation.
 - Added fictional-use, untrusted-document, protected-characteristic, and human-decision boundaries. These do not replace production governance or the original safety mission.
 - Moved saved evaluations, multi-file intake, and additional experiments out of the protected core. No claim is made of completing the full course or earning its badge.
-- Retained every original lab image: **33** from Mission 01, **35** from Mission 02, and **27** from Mission 05. Images accompany their corresponding core steps or optional walkthroughs, with differences in prompts, capabilities, and record counts labeled.
+- Retained every original lab image: **33 + 35 + 33 + 27 + 18 + 16 = 162** across Modules 01, 02, 03, 05, 06, and 10. Images accompany corresponding core steps or optional walkthroughs; differences are labeled. Some existing field-location images are reused when the source has no separate screenshot for the shortened step.
 
-The downloadable skill instruction `.txt` files are **adapted**, not byte-identical upstream assets. The solution, CSVs, PDFs, and reference screenshots are unmodified. Screenshot dates and tenant state are those of the source; they are not new validation evidence.
+The downloadable instruction `.txt` files are **adapted**, not byte-identical upstream assets. The solution, CSVs, PDFs, reference skill ZIP, JSON/DOCX examples, and screenshots are unmodified. Optional reference walkthroughs contain selected licensed source sections with local links and workshop caveats. Screenshot dates and tenant state are those of the source; they are not new validation evidence.
 
 ## ESPC branding {#espc-branding}
 

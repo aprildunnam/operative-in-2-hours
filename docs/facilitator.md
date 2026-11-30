@@ -1,76 +1,82 @@
 # Facilitator guide
 
-## Recommendation and scope {#recommendation}
+## Revised scope {#recommendation}
 
-Use selected **Missions 01, 02, and 05 only**. Their published times total **155 minutes** (45 + 50 + 60), before the conference introduction and questions. A 105-minute adaptation is plausible for prepared makers using copy/paste procedures, but **has not been timed in a live classroom**.
+The core now covers **Modules 1, 2, 3, 5, 6, and 10**. Their original estimates total **275 minutes**. The **105-minute target is an aggressive fast track**, not a validated completion promise.
 
-Mission 05's listed dependencies are the Hiring Agent, intake skill, Dataverse MCP, loaded data, Hiring Hub, and sample resumes. It does **not** require the connected Interview Agent in Mission 03 or the model/safety exercises in Mission 04. We therefore omit them without a hidden prebuilt specialist. We retain least-privilege actions and confirmation boundaries, while making clear that these do not replace the full safety mission.
+The key tradeoff is Module 6's explicitly supported **reference-skill lane**: upload the supplied ZIP rather than authoring it with a Skill Builder agent. This teaches installation, grounding, routing, and document generation, **not Python/skill authoring**. Keep that distinction in the session description.
 
-Do not add another complete module. If attendees finish early, use an extra failure check or read-only evaluation case from [extensions](./extensions). Connected agents, document generation, workflows, and scheduling introduce too much additional state or setup for the protected core.
+We remove repeated Power Apps inspections, extra scope/routing/error/deduplication tests, saved evaluations, repeated document generation, the independent calendar probe, and attendee-mailbox inspection. Every retained numbered core step has a source image. All 162 original images remain in the core or optional references.
 
-## What is and is not pre-provisioned {#provisioning-boundary}
+## Provisioning boundary and new prerequisites {#provisioning-boundary}
 
-**Not pre-provisioned:** solution, tables/app, sample rows, Hiring Agent, skills, or MCP connection. Attendees import/create all of these in the lab.
+Attendees still import the solution/data and create/configure both agents, skills, and connections themselves. A reference ZIP is a downloadable course asset, **not a pre-provisioned environment**.
 
-**Required before arrival:** a working tenant, Dataverse environment, suitable licenses and security roles, preview/harness and course-model access, MCP enabled/allowed, and credits. Send the [prerequisite checklist](./index#before-you-arrive) beforehand. Downloads may be completed in advance; imports are part of the session.
+Before arrival, confirm the [complete prerequisite list](./index#before-you-arrive), especially:
 
-If “no pre-provisioning” also means attendees arrive without any tenant/environment/access, the complete hands-on outcome cannot be promised in 105 minutes. Use a longer session, paired participation, or explicitly label a facilitator demonstration. Do not call an observer path an individual completed lab.
+- Permission to publish the specialist; it must be published before connection and after scheduling changes.
+- Work IQ People/Calendar access and organizational approvals.
+- Two controlled internal test users with provisioned Outlook mailboxes and consent to send a real test invitation.
+- A controlled, appropriately restricted Maker Dataverse connection for the specialist. Read-only actions do not limit which rows its identity can read.
 
-## Two-hour delivery plan {#delivery-plan}
+These are material additional requirements over the earlier three-module version. Do not assume a generic trial/developer environment provides all of them. If attendees lack them, either arrange an authorized paired/observer path or explicitly label scheduling incomplete. Do not promise full individual completion from a blank tenant in 105 minutes.
 
-| Session minute | Lab minute | Facilitation |
+## Dependency decisions {#dependencies}
+
+| Source module | What the fast track requires |
+| --- | --- |
+| 1 | ZIP import, publication, both CSV imports, Hiring Agent identity |
+| 2 | Intake procedure and restricted User Dataverse connection; no saved baseline |
+| 3 | Separate Interview Agent, Maker read-only data, connect toggle, publish, narrow delegation description, one useful briefing |
+| 5 | One resume, matching skill, application skill, one explicitly confirmed Developer application |
+| 6 | That application's actual ID, source reference ZIP, local document-routing rules, one downloadable Word pack |
+| 10 | Published specialist, Work IQ, two internal test mailboxes, supervised scheduling rules, one availability search and confirmed booking |
+
+Saved evaluation sets are not runtime dependencies of these useful tasks. The source's Modules 7–9 workflows are not required for internal calendar scheduling. Carry basic read-only, fairness, privacy, and untrusted-content rules into the specialist because we skip Module 4. Configure the final document-excluding delegation description once in Chapter 4 rather than repeating it in Chapter 6.
+
+## Delivery plan {#delivery-plan}
+
+| Session minute | Lab minute | Focus |
 | --- | --- | --- |
-| 0–10 | — | Explain the fictional scenario and the instructions → skill → tool → Dataverse architecture; confirm access. |
-| 10–40 | 0–30 | Start imports promptly. Use the wait for downloads and mapping explanation. Confirm 5 roles / 25 criteria. |
-| 40–55 | 30–45 | Create agent. Pause before first save so everyone checks identity/solution. |
-| 55–75 | 45–65 | Add intake procedure and restricted MCP. Everyone must prove a live read. |
-| 75–85 | 65–75 | Intake Avery and verify Candidate/Resume in Hiring Hub. |
-| 85–95 | 75–85 | Add role-matching; inspect evidence and recalculate one role total. |
-| 95–105 | 85–95 | Add application-handling; confirm one role and verify the actual linked row. |
-| 105–115 | 95–105 | Repeat intake, run the not-found check, and debrief. |
-| 115–120 | — | Questions and point back to Agent Academy. |
-
-Skill authoring is **copy/paste and inspect**, not a free-form writing exercise. Keep the distinction between descriptions (routing) and instructions (procedure) visible. Model responses may take time; avoid long unplanned debates during calls.
+| 0–10 | — | Scenario, two agents, procedure/tool distinction, real test invitation warning |
+| 10–35 | 0–25 | Start solution import immediately, then both CSVs; use import wait for downloads |
+| 35–43 | 25–33 | Hiring Agent; pause before first save for identity |
+| 43–55 | 33–45 | Copy/paste intake skill and restricted User MCP connection |
+| 55–70 | 45–60 | Build/publish/connect specialist and generate one brief |
+| 70–90 | 60–80 | One Avery intake, one match, one confirmed Developer application; no Power Apps detours |
+| 90–100 | 80–90 | Upload reference ZIP, append routing, generate/open one document |
+| 100–115 | 90–105 | Work IQ, scheduling rules, availability, explicit booking and event readback |
+| 115–120 | — | Questions, cancel-test-meeting reminder, Agent Academy continuation |
 
 ## Recovery plan {#recovery-plan}
 
-| Checkpoint / trigger | Response |
+| Trigger | Response |
 | --- | --- |
-| Before session: missing license, environment, model, or preview access | Resolve with tenant administrator in advance. If unresolved, arrange pairing/observer participation; no shared passwords. |
-| Lab minute 15: import still running/failed | Inspect the actual job with a helper. Continue explaining schema/mapping while it runs, but do not claim readiness or start duplicate imports. |
-| Lab minute 30: foundation incomplete | Pair with a willing attendee in their own environment, with permission, or observe the facilitator. The blocked attendee cannot truthfully complete live data steps alone. |
-| Lab minute 65: MCP read fails | Diagnose environment, identity, actions, and permissions. Do not skip live-read proof and proceed to writes. |
-| Lab minute 85: matching not done | Protect one confirmed application and row verification if feasible. Drop extra explanation/demonstrations first, not authentication or confirmation safeguards. |
-| Lab minute 95: end-to-end core incomplete | Use the final ten minutes for the missing core step. Mark deduplication/not-found checks as unfinished take-home work, not passed. |
-| Credits exhausted or service outage | Stop retries. Demonstrate using verified existing rows/trace if available, or explain the expected outcome and label it unexecuted. |
+| Missing access before session | Resolve with the tenant administrator, or agree an observer/paired path. Do not share passwords. |
+| Lab minute 12: import not progressing | Inspect the actual job with a helper; no duplicate imports or dependency stripping. |
+| Lab minute 25: foundation not ready | Use a consenting partner's authorized environment or observe. Mark blocked individual tasks incomplete. |
+| Lab minute 60: specialist not working | Diagnose publication/connect toggle/Maker data connection. Do not replace real delegation with an ungrounded answer. |
+| Lab minute 80: no successful application ID | Fix the failed core operation; the document skill cannot use a made-up application. |
+| Lab minute 90: document incomplete | Keep the actual failure visible. Use the bundled example only as an explicitly labeled example, not the attendee's generated result. |
+| Scheduling access unavailable / out of time | Demonstrate a controlled setup if available, or explain it without execution. Do not mark the booking task complete or fabricate free/busy. |
+| Any write times out | Check whether it committed before retrying; this matters for both applications and real invitations. |
 
-These are contingency paths, **not additional successful core paths**. Track unfinished checkpoints so participants know what remains.
+Cut exposition and optional exercises first. Do not cut import success, authentication, required publication, role-specific application confirmation, meeting confirmation, or actual-output checks. No optional test is a hidden requirement for continuing the core.
 
 ## Rehearsal and release gate {#rehearsal-and-release-gate}
 
-Before marketing this as reliably finishable, run it once in a **fresh, representative attendee environment** and record actual timings:
+In-room verification is intentionally minimal. **Facilitator validation is not.** Before promising completion, run the exact fast track once in a fresh representative environment:
 
-1. Verify preview/harness, exact available model, license, credits, role, and MCP policy.
-1. Import the bundled unchanged ZIP and publish it. Measure the wait.
-1. Import the roles, then criteria; verify every role's lookup links and total weight.
-1. Create a new agent with the supplied instructions and locked identity.
-1. Create all three skills using the supplied descriptions and procedures.
-1. Configure the five-action, user-authenticated MCP server.
-1. Run each core prompt in the stated fresh-chat sequence.
-1. Verify physical rows, relationships, and IDs; verify no premature applications.
-1. Check all five active roles are scored independently of the sample's fixed close dates.
-1. Repeat intake and execute the verified-absent Resume test.
-1. Measure total hands-on duration including authentication, permission prompts, and import waits.
-1. Confirm room instructions, fallback pairing, network/download access, and cleanup policy.
+1. Confirm all access, mailbox, connection, and publishing prerequisites.
+1. Time ZIP/publication/CSV import, both agent builds, and connection setup.
+1. Verify the source seed relationships and weights outside the participant path.
+1. Exercise the connected briefing, one intake, one match, and one confirmed application.
+1. Verify records and no premature writes privately during rehearsal, not via repeated attendee steps.
+1. Upload the unchanged reference document ZIP; confirm local skill routing and a valid downloaded document.
+1. Configure Work IQ, verify both users' mutual availability, explicitly confirm a test slot, and check event readback.
+1. Cancel the specific test meeting and verify the cancellation.
+1. Record total hands-on duration including model/tool waits and permission prompts; revise the advertised duration if it exceeds 105 minutes.
 
-**Release status:** source-reviewed adaptation; not an end-to-end tenant-tested or classroom-timed lab. Reference screenshots come from the pinned Agent Academy source and are labeled as such. Replace/add screenshots only from a properly authorized rehearsal with tenant/personal details removed.
+**Status:** source-reviewed, not end-to-end tenant-tested or classroom-timed. Screenshots are pinned source images, not new validation evidence.
 
-## Presenter notes {#presenter-notes}
-
-Use the supplied ESPC deck separately for the intro and closing; this repository does not replace or alter its required closing slide.
-
-Opening message: “This is a focused ESPC adaptation of Microsoft Agent Academy. Today we build the intake-to-application slice ourselves, including the import. The complete course is where you continue.”
-
-Closing message: “You built one slice, not a production hiring system. Continue Agent Academy for specialist agents, safety, oversight, evaluations, workflows, and monitoring.”
-
-Do not imply that a rubric removes bias, that a single successful prompt proves reliability, or that a scope instruction is a security boundary.
+Use the supplied ESPC deck separately for introduction/closing; its required end slide remains untouched. Say “selected modules and a reference document skill,” not “the complete Operative course.”

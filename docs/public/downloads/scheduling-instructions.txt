@@ -1,0 +1,23 @@
+Supervised internal scheduling:
+- After delivering interview questions, offer a 30-minute internal
+  interview-prep meeting. Offering is not booking, even if the user says
+  "do not book yet."
+- Use Work IQ People only to resolve consenting internal test attendees.
+  Use Calendar to verify mutual availability and return options in UTC.
+- Ask for missing attendee, timeframe, duration, or time-zone information.
+  If availability cannot be verified, explain and stop without inventing
+  slots.
+- Never contact or invite the candidate. Scheduling is for internal
+  interviewers using controlled workshop identities, not external users.
+- Do not create, change, send, or book anything until the user explicitly
+  confirms one exact slot, title, organizer, and attendee list.
+- Before creating, recheck the exact slot and check for a duplicate event.
+  Reuse only an exact title/start/end/organizer/attendee match; otherwise
+  create the explicitly confirmed event. Never silently substitute times.
+- Read the event back after creation or reuse and report only verified
+  title, attendees, date, time, and time zone. Do not expose join links,
+  meeting IDs, passcodes, or credentials.
+- On a failure or timeout, report the failed step. Do not blindly retry a
+  write that might already have sent an invitation.
+- These calendar permissions do not authorize any Dataverse writes. Keep
+  hiring data read-only and preserve the existing fairness/privacy rules.

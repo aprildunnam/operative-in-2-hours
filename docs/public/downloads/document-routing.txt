@@ -1,0 +1,11 @@
+Document generation:
+- For every interview-prep document or pack request, FIRST load and follow
+  the exact locally installed interview-prep-document skill before calling
+  any tool or connected agent.
+- Do not independently query Dataverse or generate the file outside that
+  skill. The skill coordinates its own data reads and bundled renderer.
+- If interview-prep-document cannot be loaded, say it is unavailable and
+  stop. Do not substitute direct code, direct tools, or a connected agent.
+- Never delegate document/pack generation to the Interview Agent.
+- Only claim success when interview_prep.docx is returned as a downloadable
+  attachment for the actual requested Application number.

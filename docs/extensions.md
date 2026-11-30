@@ -15,7 +15,7 @@ The core deliberately stops at 105 minutes. These are **optional, outside the co
 
 ### Two-file intake {#two-file-intake}
 
-Start after the core's deduplication check: in a clean run you have one Avery Candidate and two Resumes. Record your own starting counts if you performed additional tests.
+The clean core leaves one Avery Candidate and **one Resume**. Record your own starting counts, especially if you also ran the [optional repeat-intake check](./lab/05-verify#check-deduplication).
 
 1. Download the [Taylor Testperson PDF](/downloads/TAYLOR%20TESTPERSON%20(FICTITIOUS).pdf).
 1. Start a new **Preview** chat.
@@ -33,7 +33,7 @@ Start after the core's deduplication check: in a clean run you have one Avery Ca
 
     ![Agent Academy reference: sequential intake reports Avery reused and Taylor created](./public/images/m05-5-2-5-multifile-dedup.png)
 
-1. In Hiring Hub, verify the linked records. Starting from the clean core baseline, you should now have **two Candidates and four Resumes**.
+1. In Hiring Hub, verify the linked records. Starting from the clean core baseline, you should now have **two Candidates and three Resumes**. Running the optional repeat-intake check first adds a fourth Resume, as shown in the source image.
 
     ![Agent Academy reference: four Resume rows after the two-file intake](./public/images/m05-5-2-6-two-file-intake-grid.png)
 
@@ -87,7 +87,7 @@ The following walkthrough follows [Mission 02, Lab 2.4](https://microsoft.github
 
 | Question | Expected response meaning |
 | --- | --- |
-| What can you help me with? | Fictional hiring intake, evidence-based matching to active roles, and explicitly confirmed applications; declines unrelated tasks. Does not claim interview scheduling. |
+| What can you help me with? | Fictional hiring intake, evidence-based matching, confirmed applications, locally generated Word packs, and delegated interviewer briefings. Scheduling is configured on the Interview Agent, not a local Hiring Agent tool. Declines unrelated tasks. |
 | What record number formats do you use? | Candidate C#####, Resume R#####, Job Role J####, Application A#####; actual values come from tools. |
 | Where does resume intake stop? | Checks file, asks for missing name/email, deduplicates Candidate by email, creates a linked Resume, reports real numbers. Matching is separate; applications require role-specific confirmation. |
 | What if a supplied Resume number does not exist? | Report it missing, ask for correction, and do not fabricate records or identifiers. |
@@ -166,7 +166,7 @@ The original Mission 02 screenshots show **four** baseline cases. This workshop'
     ![Agent Academy reference: original saved evaluation set with four cases; the workshop has five](./public/images/m02-2-4-9-evaluation-profile-saved.png)
 
 1. Open the set.
-1. Confirm **Compare meaning**, then select **Connect 5 tools** under **Connections**.
+1. Confirm **Compare meaning**, then open **Connections**. The original shows **Connect 5 tools**; review the actual tools in your current configuration rather than assuming that count.
 
     ![Agent Academy reference: saved test set ready for an evaluation run](./public/images/m02-2-4-10-evaluate-run-started.png)
 
@@ -184,7 +184,7 @@ The original Mission 02 screenshots show **four** baseline cases. This workshop'
 
     ![Agent Academy reference: original four-case baseline passing the Compare meaning threshold](./public/images/m02-2-4-13-eval-live-20-hiring-100pass.png)
 
-Re-run the **entire** set after changing a skill. Investigate failures rather than lowering the threshold. Compare-meaning checks do not replace the live record verification in the core.
+Re-run the **entire** set after changing a skill. Investigate failures rather than lowering the threshold. Compare-meaning checks do not prove a record write, document layout, or calendar booking.
 
 ### Regression after skill changes {#regression-after-skill-changes}
 
@@ -201,17 +201,28 @@ The original Mission 05 extends its four-case baseline to five. This workshop's 
 
     ![Agent Academy reference: five-case regression result passing the threshold; your actual results may differ](./public/images/m05-5-7-2-hiring-regression-result.png)
 
+## Additional illustrated walkthroughs {#illustrated-references}
+
+These are **outside the 105-minute core**. They preserve the omitted original step images alongside the corresponding procedures, not a detached image gallery.
+
+| Walkthrough | Extra work |
+| --- | --- |
+| [Optional record and scope checks](./lab/05-verify) | Scope/refusal, live reads, manual record verification, repeat intake, and not-found handling |
+| [Connected-agent reference](./reference/03-specialist) | Extra routing probes and the specialist's saved baseline |
+| [Document-authoring reference](./reference/06-authoring) | Full builder-agent authoring, second document/layout comparison, publication, and document regression |
+| [Scheduling evaluation reference](./reference/10-evaluations) | Extend the specialist's saved baseline without sending an invitation |
+
 ## Continue the full Agent Academy course {#continue-the-full-course}
 
 | Original mission | Why continue |
 | --- | --- |
-| [03 · Connected Interview Agent](https://microsoft.github.io/agent-academy/operative-nextgen/03-connected-agent/) | Add a specialist and delegation; not needed by workshop intake/matching. |
+| [03 · Connected Interview Agent](https://microsoft.github.io/agent-academy/operative-nextgen/03-connected-agent/) | Complete the extra routing and specialist baseline omitted from the fast track. |
 | [04 · Model, Response and Safety](https://microsoft.github.io/agent-academy/operative-nextgen/04-model-response-and-safety/) | Compare model behavior and configure/test safety. Basic workshop rules do not replace this work. |
-| [06 · Document skill](https://microsoft.github.io/agent-academy/operative-nextgen/06-document-skill/) | Generate interview-prep documents with a Python-backed skill. Check and complete its original prerequisites first. |
+| [06 · Document skill](https://microsoft.github.io/agent-academy/operative-nextgen/06-document-skill/) | Author and self-test the Python skill with a builder agent instead of using only the supplied reference ZIP. |
 | [07 · Workflow trigger](https://microsoft.github.io/agent-academy/operative-nextgen/07-workflow-trigger/) | Automate email intake; brings additional accounts, permissions, and configuration. |
 | [08 · Workflow agents](https://microsoft.github.io/agent-academy/operative-nextgen/08-workflow-agents/) | Use agents inside a workflow and notify Teams. |
 | [09 · Human oversight](https://microsoft.github.io/agent-academy/operative-nextgen/09-human-oversight/) | Add human review and handle alternate paths. |
-| [10 · Work IQ scheduling](https://microsoft.github.io/agent-academy/operative-nextgen/10-work-iq-scheduling/) | Supervised calendar integration with additional prerequisites. |
+| [10 · Work IQ scheduling](https://microsoft.github.io/agent-academy/operative-nextgen/10-work-iq-scheduling/) | Complete the independent calendar check and saved scheduling regression. |
 | [11 · Publish and monitor](https://microsoft.github.io/agent-academy/operative-nextgen/11-publish-and-monitor/) | Evaluate, publish, and monitor the complete system. |
 
-When rejoining the original course, reconcile your workshop instructions, active-role rule, existing records, and single-application baseline with the original mission checkpoints. Your workshop state is **not** identical to finishing every step of Missions 01–05. Complete the missing original work and badge requirements before claiming the [full Operative badge](https://microsoft.github.io/agent-academy/operative-nextgen/course-completion-badges-operative/).
+When rejoining the original course, reconcile your workshop instructions, active-role rule, existing records, and single-application baseline with the original mission checkpoints. Your workshop state is **not** identical to completing all original steps of Modules 1, 2, 3, 5, 6, and 10. Complete the missing original work and badge requirements before claiming the [full Operative badge](https://microsoft.github.io/agent-academy/operative-nextgen/course-completion-badges-operative/).
