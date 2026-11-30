@@ -106,6 +106,8 @@ Publishing in Studio is different from installing the agent in Teams or Microsof
 
 ## Mission complete {#mission-complete}
 
-You imported a solution, built two connected agents, processed a fictional resume, matched roles, created a confirmed application, generated a Word document, and evaluated and published the Hiring Agent.
+You got hands-on with the **Microsoft Copilot Harness**: built a **multi-agent system**, extended it with **skills and MCP integration**, and used **evaluations and tool traces** to check its behavior before publishing.
+
+The hiring scenario is one example. Take the same orchestrator, specialist, skill, tool, and evaluation patterns into your own scenarios.
 
 Continue with [Agent Academy and optional exercises](../extensions) or follow the [cleanup guidance](./05-verify#cleanup) if you are finished with the environment.

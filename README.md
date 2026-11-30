@@ -2,9 +2,11 @@
 
 **[Open the workshop](https://aprildunnam.github.io/operative-in-2-hours/)**
 
-An ESPC26 hands-on workshop based on Microsoft Agent Academy Operative NextGen **Modules 1, 2, 3, 5, 6, and 11**. Import the solution and data, build two connected agents, process a fictional resume, create a confirmed application, generate an interview-prep Word document, then evaluate and publish the Hiring Agent.
+**Get hands-on with the Microsoft Copilot Harness in Copilot Studio and experience its power by building a multi-agent system with skills, MCP integration, and evaluations.**
 
-**Adapted from [Microsoft Agent Academy](https://microsoft.github.io/agent-academy/operative-nextgen/).** Continue the original course for its full curriculum and badge.
+This ESPC26 workshop uses a fictional hiring scenario to explore those building blocks. Create an orchestrator and a connected specialist, combine reusable skills with live Dataverse MCP tools, generate a Word document with a Python-backed skill, then evaluate behavior and publish. The goal is practical experience with the harness and patterns you can apply to your own scenarios.
+
+**Adapted from [Microsoft Agent Academy Operative NextGen](https://microsoft.github.io/agent-academy/operative-nextgen/), Modules 1, 2, 3, 5, 6, and 11.** Continue the original course for its full curriculum and badge.
 
 ## Workshop chapters
 

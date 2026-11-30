@@ -1,10 +1,16 @@
 # Facilitator guide
 
+## Workshop goal {#workshop-goal}
+
+Lead with **hands-on experience of the Microsoft Copilot Harness in Copilot Studio**. Participants build a multi-agent system to see how specialist agents, skills, MCP integration, and evaluations work together. The hiring scenario is the learning vehicle, not the main learning objective.
+
+Connect each milestone to a reusable capability: the harness orchestrates and delegates; skills provide focused procedures and code-backed document generation; MCP tools connect agents to live data and actions; evaluations and traces help verify actual behavior. Close by reinforcing how participants can apply these building blocks to their own scenarios.
+
 ## Delivery plan {#delivery-plan}
 
 | Session minute | Lab minute | Focus |
 | --- | --- | --- |
-| 0–10 | — | Scenario and architecture |
+| 0–10 | — | Microsoft Copilot Harness, multi-agent architecture, and the scenario |
 | 10–35 | 0–25 | Solution import, publication, and both CSV imports |
 | 35–43 | 25–33 | Hiring Agent; check identity before first save |
 | 43–55 | 33–45 | Intake skill and restricted User Dataverse connection |
@@ -12,7 +18,7 @@
 | 70–90 | 60–80 | Avery intake, matching, and a confirmed Developer application |
 | 90–100 | 80–90 | Install the document skill, append routing, generate/open the Word pack |
 | 100–115 | 90–105 | Version, two evaluation cases, inspect results, publish |
-| 115–120 | — | Questions and Agent Academy continuation |
+| 115–120 | — | Connect the capabilities to participants' own scenarios; questions and Agent Academy continuation |
 
 Timings are estimates. Rehearse the full sequence in a representative environment, including model/tool waits and evaluation execution, before using them as a completion promise.
 

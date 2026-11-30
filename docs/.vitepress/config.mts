@@ -2,7 +2,7 @@ import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   title: 'Operative in 2 Hours',
-  description: 'An ESPC26 hands-on adaptation of Microsoft Agent Academy.',
+  description: 'Get hands-on with the Microsoft Copilot Harness: build a multi-agent system with skills, MCP integration, and evaluations at ESPC26.',
   base: '/operative-in-2-hours/',
   appearance: 'dark',
   cleanUrls: true,

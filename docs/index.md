@@ -2,8 +2,8 @@
 layout: home
 hero:
   name: "Operative in 2 Hours"
-  text: "From resume to interview."
-  tagline: "ESPC26 · Connected agents, Python skills & evaluation"
+  text: "Build a multi-agent system."
+  tagline: "ESPC26 · Hands-on with the Microsoft Copilot Harness"
   actions:
     - theme: brand
       text: Start your mission
@@ -12,19 +12,21 @@ hero:
       text: Get the field kit
       link: /downloads
 features:
-  - title: Build connected agents
-    details: Import the hiring solution and data, then connect a Hiring Agent to an interview specialist.
-  - title: Turn a resume into a prep pack
-    details: Intake, match, confirm an application, and use a Python skill to produce a Word document.
-  - title: Evaluate and publish
-    details: Check an instruction boundary and a live data read, inspect the results, and publish your agent.
+  - title: Build a multi-agent system
+    details: Create an orchestrator and a connected specialist. See how the harness delegates work between them.
+  - title: Extend with skills and MCP
+    details: Combine reusable procedures and a Python document skill with MCP tools that work with live Dataverse data.
+  - title: Evaluate real behavior
+    details: Run repeatable evaluations, inspect actual tool traces, and publish the agent you built.
 ---
 
-## Your mission
+## Hands-on with the Microsoft Copilot Harness
 
-Build a hiring assistant that processes Avery's fictional resume, explains evidence-based role matches, creates an application for a role you confirm, and generates an interview-prep Word document. Finish by creating a reusable evaluation set and publishing the Hiring Agent.
+**The goal is to get hands-on with the Microsoft Copilot Harness in Copilot Studio and experience its power by building a multi-agent system with skills, MCP integration, and evaluations.**
 
-This is fictional learning data. A fit score supports human review; it is not a hiring decision.
+A fictional hiring scenario gives you a practical way to explore those building blocks. You will connect a Hiring Agent to an interview specialist, use skills and live data to process a resume and generate a Word document, then evaluate the agent's behavior and publish it. The patterns you learn apply beyond this scenario.
+
+The sample data is fictional. A fit score supports human review; it is not a hiring decision.
 
 ## Workshop chapters
 
