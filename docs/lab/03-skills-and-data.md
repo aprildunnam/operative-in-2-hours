@@ -13,12 +13,20 @@ The procedures are supplied for copy/paste, not line-by-line typing. Read the st
 ## Create resume-intake from blank {#create-resume-intake}
 
 1. On **Hiring Agent → Build**, beside **Skills**, select **Add skill**.
+
+    ![Agent Academy reference: Add skill control in the Skills building block](../public/images/m02-2-1-1-build-15-add-skill.png)
+
 1. Select **Create from blank**.
+
+    ![Agent Academy reference: Add skill dialog with Create from blank highlighted](../public/images/m02-2-1-2-blank-skill-editor.png)
+
 1. Set **Name** to:
 
     ```text
     resume-intake
     ```
+
+    ![Agent Academy reference: resume-intake skill name entered](../public/images/m02-2-1-3-resume-intake-name.png)
 
 1. Copy and paste the following as the **Description**,
 
@@ -27,6 +35,8 @@ The procedures are supplied for copy/paste, not line-by-line typing. Read the st
     reads the resume, creates or reuses the Candidate, and creates a new linked
     Resume record in Dataverse. Does not match roles or create Job Applications.
     ```
+
+    ![Agent Academy reference: resume intake routing description entered; use the workshop description above](../public/images/m02-2-1-4-resume-intake-description.png)
 
 1. Copy and paste the following as the **Instructions**,
 
@@ -37,15 +47,29 @@ The procedures are supplied for copy/paste, not line-by-line typing. Read the st
 1. Select **Create**.
 1. Select **Save** on the agent.
 
+    ![Agent Academy reference: intake skill created on the agent](../public/images/m02-2-1-6-build-17-skill-created.png)
+
 Before moving on, find these rules in the procedure: check type/size **before reading**, deduplicate Candidate by email, create a **new Resume** for each accepted intake, report real record numbers, and stop on failures. A missing email needs clarification, not a guessed address.
 
 ## Connect Dataverse with least privilege {#connect-dataverse}
 
 1. On **Build**, beside **Tools**, select **Add tool**.
+
+    ![Agent Academy reference: Add tool control in the Tools building block](../public/images/m02-2-2-1-tool-catalog-open.png)
+
 1. In **Add a tool**, select the **Model Context Protocol (MCP)** filter.
+
+    ![Agent Academy reference: tool catalog filtered to Dataverse MCP servers](../public/images/m02-2-2-2-build-04-mcp-list.png)
+
 1. Select **Microsoft Dataverse MCP Server**.
+
+    ![Agent Academy reference: Dataverse MCP server detail with Add highlighted](../public/images/m02-2-2-3-build-05-dataverse-mcp-detail.png)
+
 1. Select **Add**.
 1. If prompted, select or create your own Dataverse connection and finish authentication.
+
+    ![Agent Academy reference: Dataverse MCP server added successfully](../public/images/m02-2-2-4-build-06-dataverse-mcp-added.png)
+
 1. Open the added server under **Tools**.
 1. Set **Authentication mode** to **User**.
 
@@ -74,6 +98,9 @@ The five-action set matches the source course. The core path creates records and
 
 1. Open **Preview**.
 1. Select **New chat**.
+
+    ![Agent Academy reference: Hiring Agent Preview session controls](../public/images/m02-2-3-1-build-07-preview.png)
+
 1. Ask:
 
     ```text
@@ -82,10 +109,19 @@ The five-action set matches the source course. The core path creates records and
     ```
 
 1. If a **Permission Required** card appears, review it and allow only the actions needed for the query.
+
+    ![Agent Academy reference: live job-role question sent from a fresh Preview chat](../public/images/m02-2-3-2-build-08-mcp-test.png)
+
 1. Inspect the activity details for actual Dataverse calls such as `describe` and `read_query`.
 1. Compare the returned titles with Hiring Hub's five active Job Roles.
 
+    ![Agent Academy reference: five job roles returned from Dataverse](../public/images/m02-2-3-3-build-09-mcp-result.png)
+
 Expected titles: Power Automate Specialist, Power BI Analyst, Power Platform Architect, Power Platform Consultant, and Power Platform Developer. Record numbers are assigned in your environment; **write down yours rather than assuming J1000–J1004**.
+
+To compare the intake skill's explanation with its procedure, you can ask `What can the resume-intake skill do for me?` in a new chat. It should describe file checks, email-based Candidate reuse, a linked Resume, and real record numbers, then stop at intake. This explanation is not proof of a successful write.
+
+![Agent Academy reference: Hiring Agent explains the resume-intake skill](../public/images/m02-2-3-4-build-41-j1004-criteria.png)
 
 ::: warning A plausible answer is not proof
 No tool calls, wrong titles, or no rows means the data check has failed. Check the environment, connection identity, tool toggles, import jobs, and web knowledge sources. Do not continue to writes until the live read works.

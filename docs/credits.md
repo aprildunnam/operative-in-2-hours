@@ -17,7 +17,7 @@ The upstream repository is [microsoft/agent-academy](https://github.com/microsof
 | `docs/operative-nextgen/01-get-started/assets/sample-data/*.csv` | Two unmodified seed files in downloads |
 | `docs/operative/test-data/resumes/AVERY EXAMPLE (FICTITIOUS).pdf` | Unmodified core fictional resume |
 | `docs/operative/test-data/resumes/TAYLOR TESTPERSON (FICTITIOUS).pdf` | Unmodified optional fictional resume |
-| `docs/operative-nextgen/{01-get-started,02-instructions-skills-dataverse-mcp,05-intake-matching-applications}/assets/*.png` | Selected unmodified reference screenshots; original filenames retained |
+| `docs/operative-nextgen/{01-get-started,02-instructions-skills-dataverse-mcp,05-intake-matching-applications}/assets/*.png` | All 95 images referenced by the three original labs, unmodified with original filenames retained |
 
 ## What changed {#what-changed}
 
@@ -32,6 +32,7 @@ The upstream repository is [microsoft/agent-academy](https://github.com/microsof
 - Added Candidate/Resume relationship verification before application creation.
 - Added fictional-use, untrusted-document, protected-characteristic, and human-decision boundaries. These do not replace production governance or the original safety mission.
 - Moved saved evaluations, multi-file intake, and additional experiments out of the protected core. No claim is made of completing the full course or earning its badge.
+- Retained every original lab image: **33** from Mission 01, **35** from Mission 02, and **27** from Mission 05. Images accompany their corresponding core steps or optional walkthroughs, with differences in prompts, capabilities, and record counts labeled.
 
 The downloadable skill instruction `.txt` files are **adapted**, not byte-identical upstream assets. The solution, CSVs, PDFs, and reference screenshots are unmodified. Screenshot dates and tenant state are those of the source; they are not new validation evidence.
 

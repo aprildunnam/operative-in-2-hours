@@ -22,4 +22,4 @@ Microsoft assets are pinned to the revision in [Credits](./credits), rather than
 
 ## Screenshot convention
 
-Screenshots in this workshop are **reference images from Agent Academy**, not captures of your tenant or proof that this adaptation has been live-tested. Preview interfaces and labels can change. If the UI differs, use the expected result and [troubleshooting](./troubleshooting); do not substitute the classic experience.
+All **95 original lab images** from Missions 01, 02, and 05 are retained alongside the matching core steps or [optional walkthroughs](./extensions). They are **reference images from Agent Academy**, not captures of your tenant or proof that this adaptation has been live-tested. Original examples may show different prompts, capabilities, or record counts; follow the workshop text and captions. Preview interfaces and labels can change. If the UI differs, use the expected result and [troubleshooting](./troubleshooting); do not substitute the classic experience.

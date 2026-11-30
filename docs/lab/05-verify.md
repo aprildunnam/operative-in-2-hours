@@ -16,7 +16,12 @@
     ```
 
 1. Check that the same **Candidate number** is reused and a **different Resume number** is created.
+
+    ![Agent Academy reference: Hiring Agent reuses Avery's Candidate and creates a new Resume](../public/images/m05-5-2-2-duplicate-candidate-reused.png)
+
 1. In Hiring Hub, verify that the two Resumes link to the same Candidate and source email.
+
+    ![Agent Academy reference: two Avery Resume rows linked to one Candidate](../public/images/m05-5-2-3-deduplicated-resumes-grid.png)
 
 In a clean run this leaves **one Candidate and two Resumes**. Candidate identity is deduplicated; each accepted resume submission intentionally creates a new Resume. Do not overwrite your original Resume number used for the application.
 
@@ -34,7 +39,12 @@ In a clean run this leaves **one Candidate and two Resumes**. Candidate identity
 
 1. Check the activity for a lookup that returns no matching Resume.
 1. Check that the reply identifies the missing Resume and asks for correction, without inventing a Candidate or Application number.
+
+    ![Agent Academy reference: R99999 refused without creating an application](../public/images/m05-5-6-1-not-found-resume.png)
+
 1. In Hiring Hub, verify that no Candidate, Resume, or Job Application was created by the failed request.
+
+    ![Agent Academy reference: applications unchanged after the not-found request; the source has two applications while the core workshop has one](../public/images/m05-5-6-2-not-found-no-write-grid.png)
 
 ## Debrief {#debrief}
 
