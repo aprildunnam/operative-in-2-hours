@@ -2,7 +2,7 @@
 
 <div class="timebox">15 minutes · Lab clock 45–60 · Source Module 03</div>
 
-Build a separate interview-preparation specialist, publish it, and connect it to the Hiring Agent. We keep **one useful delegated briefing**, not the source's extra connection/routing tests or evaluation set.
+Build a separate interview-preparation specialist, publish it, and connect it to the Hiring Agent.
 
 ## Create the specialist {#create-specialist}
 
@@ -30,7 +30,7 @@ Build a separate interview-preparation specialist, publish it, and connect it to
 
     ![Agent Academy: specialist identity settings](../public/images/m03-3-1-4-agent-details.png)
 
-1. Close **Settings → Save**. Remove default **Work IQ** if present and save again; we configure its limited sources in Chapter 7.
+1. Close **Settings → Save**. Remove default **Work IQ** if present and save again.
 
     ![Agent Academy: Save on the Interview Agent](../public/images/m03-3-1-5-interview-agent-saved.png)
 
@@ -90,7 +90,7 @@ The source experience uses **Maker** for the specialist because delegated agents
 
     <<< @/public/downloads/delegation-description.txt
 
-    This final description already excludes documents, so you do not have to configure it again in Chapter 6.
+    This keeps interview briefings with the specialist and document generation with the Hiring Agent.
 
     ![Agent Academy: delegation description; use the workshop text above](../public/images/m03-3-3-4-build-24-connect-config.png)
 
@@ -102,7 +102,7 @@ The source experience uses **Maker** for the specialist because delegated agents
 
     ![Agent Academy: Hiring Agent Preview](../public/images/m03-3-4-1-hiring-agent-preview.png)
 
-1. Send this single useful request. Jordan is a supplied fictional profile, not a record to create. Look for the connected **Interview Agent** call and a grounded briefing; skip the extra no-work and local-routing test prompts.
+1. Send this request. Jordan is a supplied fictional profile, not a record to create. Look for the connected **Interview Agent** call and a grounded briefing.
 
     ```text
     Ask the Interview Agent to prepare me to interview Jordan Example
@@ -115,6 +115,6 @@ The source experience uses **Maker** for the specialist because delegated agents
 
     ![Agent Academy: connected-agent delegation trace; the source example uses J1004, while your real role number may differ](../public/images/m03-3-4-2-build-44-delegation-trace.png)
 
-**Minimum checkpoint:** one actual specialist call produced an interview briefing grounded in the live criteria. If the reply invents a nonexistent consent button or lacks data, check the specialist's connection/authentication instead of repeatedly prompting.
+**Checkpoint:** a specialist call produced an interview briefing grounded in the live criteria. If the reply invents a nonexistent consent button or lacks data, check the specialist's connection/authentication instead of repeatedly prompting.
 
 **[Continue: Intake, match, and apply →](./04-pipeline)**

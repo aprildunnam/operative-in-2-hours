@@ -17,16 +17,16 @@ export default defineConfig({
     ],
     sidebar: [
       {
-        text: 'Your 105-minute mission',
+        text: 'Workshop',
         items: [
-          { text: 'Briefing & prerequisites', link: '/' },
+          { text: 'Overview', link: '/' },
           { text: '1. Import the foundation · 25 min', link: '/lab/01-foundation' },
           { text: '2. Create the agent · 8 min', link: '/lab/02-agent' },
           { text: '3. Skills & live data · 12 min', link: '/lab/03-skills-and-data' },
           { text: '4. Connected specialist · 15 min', link: '/lab/04-connected-agent' },
           { text: '5. Intake, match & apply · 20 min', link: '/lab/04-pipeline' },
           { text: '6. Generate the document · 10 min', link: '/lab/06-document' },
-          { text: '7. Work IQ scheduling · 15 min', link: '/lab/07-scheduling' }
+          { text: '7. Evaluate & publish · 15 min', link: '/lab/07-evaluate-and-publish' }
         ]
       },
       {

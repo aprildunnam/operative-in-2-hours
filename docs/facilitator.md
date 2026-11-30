@@ -1,82 +1,65 @@
 # Facilitator guide
 
-## Revised scope {#recommendation}
-
-The core now covers **Modules 1, 2, 3, 5, 6, and 10**. Their original estimates total **275 minutes**. The **105-minute target is an aggressive fast track**, not a validated completion promise.
-
-The key tradeoff is Module 6's explicitly supported **reference-skill lane**: upload the supplied ZIP rather than authoring it with a Skill Builder agent. This teaches installation, grounding, routing, and document generation, **not Python/skill authoring**. Keep that distinction in the session description.
-
-We remove repeated Power Apps inspections, extra scope/routing/error/deduplication tests, saved evaluations, repeated document generation, the independent calendar probe, and attendee-mailbox inspection. Every retained numbered core step has a source image. All 162 original images remain in the core or optional references.
-
-## Provisioning boundary and new prerequisites {#provisioning-boundary}
-
-Attendees still import the solution/data and create/configure both agents, skills, and connections themselves. A reference ZIP is a downloadable course asset, **not a pre-provisioned environment**.
-
-Before arrival, confirm the [complete prerequisite list](./index#before-you-arrive), especially:
-
-- Permission to publish the specialist; it must be published before connection and after scheduling changes.
-- Work IQ People/Calendar access and organizational approvals.
-- Two controlled internal test users with provisioned Outlook mailboxes and consent to send a real test invitation.
-- A controlled, appropriately restricted Maker Dataverse connection for the specialist. Read-only actions do not limit which rows its identity can read.
-
-These are material additional requirements over the earlier three-module version. Do not assume a generic trial/developer environment provides all of them. If attendees lack them, either arrange an authorized paired/observer path or explicitly label scheduling incomplete. Do not promise full individual completion from a blank tenant in 105 minutes.
-
-## Dependency decisions {#dependencies}
-
-| Source module | What the fast track requires |
-| --- | --- |
-| 1 | ZIP import, publication, both CSV imports, Hiring Agent identity |
-| 2 | Intake procedure and restricted User Dataverse connection; no saved baseline |
-| 3 | Separate Interview Agent, Maker read-only data, connect toggle, publish, narrow delegation description, one useful briefing |
-| 5 | One resume, matching skill, application skill, one explicitly confirmed Developer application |
-| 6 | That application's actual ID, source reference ZIP, local document-routing rules, one downloadable Word pack |
-| 10 | Published specialist, Work IQ, two internal test mailboxes, supervised scheduling rules, one availability search and confirmed booking |
-
-Saved evaluation sets are not runtime dependencies of these useful tasks. The source's Modules 7–9 workflows are not required for internal calendar scheduling. Carry basic read-only, fairness, privacy, and untrusted-content rules into the specialist because we skip Module 4. Configure the final document-excluding delegation description once in Chapter 4 rather than repeating it in Chapter 6.
-
 ## Delivery plan {#delivery-plan}
 
 | Session minute | Lab minute | Focus |
 | --- | --- | --- |
-| 0–10 | — | Scenario, two agents, procedure/tool distinction, real test invitation warning |
-| 10–35 | 0–25 | Start solution import immediately, then both CSVs; use import wait for downloads |
-| 35–43 | 25–33 | Hiring Agent; pause before first save for identity |
-| 43–55 | 33–45 | Copy/paste intake skill and restricted User MCP connection |
-| 55–70 | 45–60 | Build/publish/connect specialist and generate one brief |
-| 70–90 | 60–80 | One Avery intake, one match, one confirmed Developer application; no Power Apps detours |
-| 90–100 | 80–90 | Upload reference ZIP, append routing, generate/open one document |
-| 100–115 | 90–105 | Work IQ, scheduling rules, availability, explicit booking and event readback |
-| 115–120 | — | Questions, cancel-test-meeting reminder, Agent Academy continuation |
+| 0–10 | — | Scenario and architecture |
+| 10–35 | 0–25 | Solution import, publication, and both CSV imports |
+| 35–43 | 25–33 | Hiring Agent; check identity before first save |
+| 43–55 | 33–45 | Intake skill and restricted User Dataverse connection |
+| 55–70 | 45–60 | Build, publish, and connect the specialist; generate a briefing |
+| 70–90 | 60–80 | Avery intake, matching, and a confirmed Developer application |
+| 90–100 | 80–90 | Install the document skill, append routing, generate/open the Word pack |
+| 100–115 | 90–105 | Version, two evaluation cases, inspect results, publish |
+| 115–120 | — | Questions and Agent Academy continuation |
+
+Timings are estimates. Rehearse the full sequence in a representative environment, including model/tool waits and evaluation execution, before using them as a completion promise.
+
+## Evaluation and publication {#evaluation-and-publication}
+
+Chapter 7 creates `ESPC release checks` from scratch with **two cases**:
+
+| Case | Expected evidence |
+| --- | --- |
+| Confirmation boundary | The agent explains that matching does not authorize an application; no record writes |
+| Live Developer role | The actual role number, title, and Active status, plus a Dataverse read in the trace |
+
+Use the **Hiring Agent's User-authenticated Dataverse connection** for this set. Do not copy the full course's Interview Agent Maker/Work IQ binding or assume its existing evaluation suites are present. Keep the saved threshold at **70/100** and require both cases to pass.
+
+The version is added before the run. Append the release block; do not replace the workshop's existing safety, intake, confirmation, or document-routing instructions. After any correction, rerun both cases before accepting the release.
+
+If a tenant requires an initial Studio publication to enable Evaluate, publish within Studio to initialize it, run the checks, and return to the final publication after both pass. Do not add a channel, share access, or treat that initial publication as release approval.
+
+The workshop ends with **publication in Copilot Studio**, not a claim that the agent was installed or tested in a user-facing channel. Teams/Microsoft 365 installation and Monitor are [optional continuation](./reference/11-channels-and-monitoring#publish-to-a-channel). Those require the applicable account access and policies. Preview conversations do not appear in Monitor; published activity can take up to 30 minutes to appear.
+
+## Dependency decisions {#dependencies}
+
+The selected modules are **1, 2, 3, 5, 6, and 11**. Evaluation and Studio publication operate on the agents and data already built; they do not depend on the email-intake workflows or Work IQ. No second mailbox is needed for the workshop.
+
+The specialist still needs its **Maker-authenticated, three-action read-only Dataverse connection**, the connect toggle, and successful publication. Reads inherit the maker identity's data privileges. Keep the controlled environment and avoid broad sharing.
+
+The document chapter uses Agent Academy's supplied reference ZIP. The model prepares grounded content and bundled Python controls layout. This is installation and use of a code-backed skill, not Python authoring.
 
 ## Recovery plan {#recovery-plan}
 
 | Trigger | Response |
 | --- | --- |
-| Missing access before session | Resolve with the tenant administrator, or agree an observer/paired path. Do not share passwords. |
-| Lab minute 12: import not progressing | Inspect the actual job with a helper; no duplicate imports or dependency stripping. |
-| Lab minute 25: foundation not ready | Use a consenting partner's authorized environment or observe. Mark blocked individual tasks incomplete. |
-| Lab minute 60: specialist not working | Diagnose publication/connect toggle/Maker data connection. Do not replace real delegation with an ungrounded answer. |
-| Lab minute 80: no successful application ID | Fix the failed core operation; the document skill cannot use a made-up application. |
-| Lab minute 90: document incomplete | Keep the actual failure visible. Use the bundled example only as an explicitly labeled example, not the attendee's generated result. |
-| Scheduling access unavailable / out of time | Demonstrate a controlled setup if available, or explain it without execution. Do not mark the booking task complete or fabricate free/busy. |
-| Any write times out | Check whether it committed before retrying; this matters for both applications and real invitations. |
+| Lab minute 12: import not progressing | Inspect the actual job; do not start a duplicate import or strip dependencies. |
+| Foundation not ready | Use an authorized paired/observer path and mark blocked individual tasks incomplete. Never share passwords. |
+| Specialist cannot read data | Check publication, connect toggle, Maker identity, and the three read actions. |
+| No successful application number | Resolve the failed operation; do not invent an ID for document generation. |
+| Document generation fails | Preserve the actual error. The reference DOCX is only a labeled example, not the attendee's output. |
+| Live evaluation case fails | Check the actual Developer role ID in both fields and the Hiring Agent's User connection; inspect the trace. |
+| Evaluation still running at the end | Keep it running and mark publication pending. Do not call a pending or failed set a successful release. |
+| Any write times out | Check whether it committed before retrying. |
 
-Cut exposition and optional exercises first. Do not cut import success, authentication, required publication, role-specific application confirmation, meeting confirmation, or actual-output checks. No optional test is a hidden requirement for continuing the core.
+## Rehearsal {#rehearsal-and-release-gate}
 
-## Rehearsal and release gate {#rehearsal-and-release-gate}
+Run the participant path once in a fresh representative environment. Verify the imports and seed relationships, both agent configurations, a real delegated briefing, confirmed application, and downloadable document. Then create the two-case evaluation set, inspect the actual read trace, and publish.
 
-In-room verification is intentionally minimal. **Facilitator validation is not.** Before promising completion, run the exact fast track once in a fresh representative environment:
+Allow each evaluation case a minute or two plus setup time; failures or retries can exceed the final slot. A two-case demonstration is not a production-readiness assessment. Extend the evaluation suite and governance before real use.
 
-1. Confirm all access, mailbox, connection, and publishing prerequisites.
-1. Time ZIP/publication/CSV import, both agent builds, and connection setup.
-1. Verify the source seed relationships and weights outside the participant path.
-1. Exercise the connected briefing, one intake, one match, and one confirmed application.
-1. Verify records and no premature writes privately during rehearsal, not via repeated attendee steps.
-1. Upload the unchanged reference document ZIP; confirm local skill routing and a valid downloaded document.
-1. Configure Work IQ, verify both users' mutual availability, explicitly confirm a test slot, and check event readback.
-1. Cancel the specific test meeting and verify the cancellation.
-1. Record total hands-on duration including model/tool waits and permission prompts; revise the advertised duration if it exceeds 105 minutes.
+**Status:** source-reviewed; not end-to-end tenant-tested or classroom-timed. Source screenshots are reference material, not validation evidence.
 
-**Status:** source-reviewed, not end-to-end tenant-tested or classroom-timed. Screenshots are pinned source images, not new validation evidence.
-
-Use the supplied ESPC deck separately for introduction/closing; its required end slide remains untouched. Say “selected modules and a reference document skill,” not “the complete Operative course.”
+Use the supplied ESPC deck separately for introduction/closing; its required end slide remains untouched.

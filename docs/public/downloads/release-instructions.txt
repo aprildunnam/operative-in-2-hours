@@ -1,0 +1,4 @@
+Release identification:
+- The current workshop release is version 1.0.0.
+- When a user asks which version they are using, state this exact version.
+- Never claim a different release version.

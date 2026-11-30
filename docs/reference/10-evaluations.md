@@ -2,11 +2,11 @@
 
 <div class="timebox">Optional · Outside the core workshop</div>
 
-The [core scheduling chapter](../lab/07-scheduling) keeps one availability search and one explicitly confirmed booking. This saved regression is additional work outside the 105-minute budget.
+Complete the [optional Work IQ scheduling exercise](./10-scheduling) before adding this regression case.
 
 First create the four-case [Interview Agent baseline](./03-specialist). Keep the saved/published Work IQ configuration. The fifth case below tests instruction knowledge without creating an invitation; a passing grade does not prove a real calendar booking.
 
-For the removed independent Calendar-only probe and attendee-mailbox inspection, see [original Module 10, section 10.2](https://microsoft.github.io/agent-academy/operative-nextgen/10-work-iq-scheduling/#_10-2-find-times-and-book-a-meeting-from-the-agent-s-preview-pane). They have no additional unique screenshots; their original images are retained in the core.
+For additional calendar checks, see [original Module 10, section 10.2](https://microsoft.github.io/agent-academy/operative-nextgen/10-work-iq-scheduling/#_10-2-find-times-and-book-a-meeting-from-the-agent-s-preview-pane).
 
 **Source:** [Agent Academy Module 10](https://microsoft.github.io/agent-academy/operative-nextgen/10-work-iq-scheduling/), pinned revision [0726a031](https://github.com/microsoft/agent-academy/tree/0726a031369829ebc22938207cc04bab7819c6d8). Selected MIT-licensed source sections retain original step images; local links and workshop caveats are adapted. Follow the core's safeguards and actual IDs when examples differ.
 

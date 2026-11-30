@@ -2,7 +2,7 @@
 
 <div class="timebox">10 minutes · Lab clock 80–90 · Source Module 06</div>
 
-Use the **ready-made reference Python skill ZIP** supplied by Agent Academy. The source explicitly permits skipping skill authoring. We do **not** create a Skill Builder agent, write Python, compare two generated documents, or build an evaluation set during the core.
+Install Agent Academy's **interview-prep document skill** and use it to create a Word document from your saved application.
 
 The model prepares grounded content; bundled Python controls the Word document's layout. No local Python installation is needed.
 
@@ -20,7 +20,7 @@ The model prepares grounded content; bundled Python controls the Word document's
 
     ![Agent Academy: four installed skills](../public/images/m06-6-2-3-document-skill-added.png)
 
-1. Append the following to the Hiring Agent's existing **Instructions**, then **Save**. Do not replace the earlier intake/confirmation rules. The connected specialist's description already excludes documents, so it needs no further edit.
+1. Append the following to the Hiring Agent's existing **Instructions**, then **Save**. Preserve the earlier intake/confirmation rules and the connected specialist's description.
 
     <<< @/public/downloads/document-routing.txt
 
@@ -38,10 +38,10 @@ The model prepares grounded content; bundled Python controls the Word document's
 
     ![Agent Academy: generated interview_prep.docx download](../public/images/m06-6-3-2-document-download.png)
 
-1. Download and open the document once. Confirm it is for your Candidate and Role and contains the criteria/evidence table and grouped interview questions. This is the single artifact check; do not generate a second copy for comparison.
+1. Download and open the document. Confirm it is for your Candidate and Role and contains the criteria/evidence table and grouped interview questions.
 
     ![Agent Academy: interview preparation document open in Word](../public/images/m06-6-3-3-document-structure-verified.png)
 
-**Minimum checkpoint:** a real, downloadable Word document for your **A#####**. If the skill or `python-docx` is unavailable, report the failure; do not substitute a generic chat answer or try a network package install. The Hiring Agent does not need publishing to use its saved skill in Preview.
+**Checkpoint:** a real, downloadable Word document for your **A#####**. If the skill or `python-docx` is unavailable, report the failure; do not substitute a generic chat answer or try a network package install.
 
-**[Continue: Schedule the internal prep meeting →](./07-scheduling)**
+**[Continue: Evaluate and publish →](./07-evaluate-and-publish)**

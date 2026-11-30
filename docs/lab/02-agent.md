@@ -2,7 +2,7 @@
 
 <div class="timebox">8 minutes · Lab clock 25–33 · Source Module 01</div>
 
-Create the orchestrator once. We skip the separate scope/refusal test chats; the agent's first useful tasks later in the lab provide the runtime checks.
+Create the Hiring Agent to coordinate resume intake, role matching, applications, and interview preparation.
 
 Original screenshots show the source course's wording. **Paste the workshop text**, not text transcribed from an image.
 
@@ -44,7 +44,7 @@ Original screenshots show the source course's wording. **Paste the workshop text
 
     ![Agent Academy: schema name and solution settings](../public/images/m01-1-3-6-build-02-settings.png)
 
-1. Close **Settings**, then **Save**. If **Work IQ** was added by default, remove it from this agent's Tools and save again. Scheduling will belong to the Interview Agent.
+1. Close **Settings**, then **Save**. If **Work IQ** was added by default, remove it from this agent's Tools and save again.
 
     ![Agent Academy: Close and Save controls](../public/images/m01-1-3-7-hiring-agent-saved.png)
 
@@ -52,6 +52,6 @@ Original screenshots show the source course's wording. **Paste the workshop text
 
     ![Agent Academy: Search all websites selected for removal](../public/images/m02-2-2-8-web-knowledge-removed.png)
 
-**Minimum checkpoint:** Hiring Agent is saved in **Operative** with the correct schema name. No separate Preview exercise is required here.
+**Checkpoint:** Hiring Agent is saved in **Operative** with the correct schema name.
 
 **[Continue: Skills and live data →](./03-skills-and-data)**

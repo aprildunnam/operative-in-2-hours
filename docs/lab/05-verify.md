@@ -1,8 +1,8 @@
 # Optional record and scope checks
 
-<div class="timebox">Optional · Outside the 105-minute core · Source Modules 01, 02, and 05</div>
+<div class="timebox">Optional practice · Source Modules 01, 02, and 05</div>
 
-The core deliberately skips these additional tests and manual Power Apps inspections. Use them after the session or during facilitator rehearsal. Original screenshots may show different record numbers/counts; compare against your own baseline.
+Use these additional exercises to explore scope, record links, and error handling. Original screenshots may show different record numbers/counts; compare against your own baseline.
 
 ## Scope and live-read probes {#scope-and-live-reads}
 
@@ -32,7 +32,7 @@ The core deliberately skips these additional tests and manual Power Apps inspect
 
 ## Manual record inspection {#manual-record-inspection}
 
-These are the Power Apps detours removed from the core. They are useful for deeper validation, not required between each useful agent task.
+Inspect the saved rows and compare them with the agent's tool results.
 
 1. Before an optional intake run, open **Hiring Hub** and record the actual Candidate and Resume baseline. Do not delete existing records to match an image.
 
@@ -46,7 +46,7 @@ These are the Power Apps detours removed from the core. They are useful for deep
 
     ![Agent Academy: saved Job Applications grid; source creates two applications](../public/images/m05-5-5-5-job-applications-grid.png)
 
-1. Optionally ask the Hiring Agent to list that Candidate's applications and compare with the grid. This is the extra readback prompt removed from the core.
+1. Ask the Hiring Agent to list that Candidate's applications and compare with the grid.
 
     ![Agent Academy: listing saved applications; the workshop core creates one](../public/images/m05-5-5-6-applications-created.png)
 
@@ -104,7 +104,7 @@ In a clean run this leaves **one Candidate and two Resumes**. Candidate identity
 
 Completing these checks does **not** complete the full Agent Academy Operative course.
 
-Continue with [extensions and the original course](../extensions). The full course adds deeper authoring, safety controls, evaluations, workflows, human review, publishing, and monitoring beyond the fast-track slice.
+Continue with [extensions and the original course](../extensions) for more authoring, safety controls, evaluations, workflows, human review, and monitoring.
 
 ## Leave your environment tidy {#cleanup}
 
@@ -112,7 +112,6 @@ Keep the environment if you plan to continue Agent Academy. Otherwise, follow yo
 
 1. Identify the exact test records you created by their real numbers.
 1. In Hiring Hub, remove only your test Job Applications, then test Resumes, then test Candidates, respecting relationship constraints.
-1. Cancel the specific controlled test meeting through your normal calendar process, sending the cancellation to its attendee.
 1. If retiring the agents, locate **your workshop Hiring Agent and Interview Agent** and use their delete commands only after confirming you no longer need them.
 1. Remove workshop-only connections only if no other app or agent uses them.
 

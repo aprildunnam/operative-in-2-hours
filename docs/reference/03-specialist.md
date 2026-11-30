@@ -2,9 +2,9 @@
 
 <div class="timebox">Optional · Outside the core workshop</div>
 
-Complete the [core connection chapter](../lab/04-connected-agent) first. These extra routing probes and saved evaluations are outside the 105-minute budget. Use your actual Developer role number instead of the original `J1004`.
+Complete the [connection chapter](../lab/04-connected-agent) first. Use your actual Developer role number instead of the original `J1004` in these additional routing and evaluation exercises.
 
-The source's four-case baseline is about the specialist's instructions, not a calendar integration test. **Keep the Work IQ configuration added in Chapter 7**; do not remove it to reproduce an earlier source state. The extracted procedure below reflects this adjustment.
+The source's four-case baseline checks the specialist's instructions and is separate from the Hiring Agent's **ESPC release checks** set.
 
 **Source:** [Agent Academy Module 03](https://microsoft.github.io/agent-academy/operative-nextgen/03-connected-agent/), pinned revision [0726a031](https://github.com/microsoft/agent-academy/tree/0726a031369829ebc22938207cc04bab7819c6d8). Selected MIT-licensed source sections retain original step images; local links and workshop caveats are adapted. Follow the core's safeguards and actual IDs when examples differ.
 
@@ -62,7 +62,7 @@ The **Evaluate** tab tests one agent at a time, so the Hiring Agent's set from M
 
 Like the Hiring Agent's baseline in Mission 02, this first set asks the specialist about itself: who it is, which identifiers it uses, what it does when the hiring data doesn't support an answer, and where its boundaries are. None of those cases need live data, so the set behaves the same in any environment and you can re-run it after any change without setting anything up first.
 
-1. Open the published **Interview Agent**. Keep the Work IQ configuration from Chapter 7 saved. These self-description cases do not require live tool calls.
+1. Open the published **Interview Agent**. These self-description cases do not require live tool calls.
 
 1. Select the **Evaluate** tab.
 

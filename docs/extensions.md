@@ -1,8 +1,8 @@
 # Extend the mission
 
-The core deliberately stops at 105 minutes. These are **optional, outside the core budget**, not hidden requirements for finishing it. Time allowances are planning estimates, not measured promises.
+Explore these optional exercises after completing the workshop.
 
-**Source:** [Microsoft Agent Academy Operative NextGen](https://microsoft.github.io/agent-academy/operative-nextgen/). The walkthroughs below retain the original screenshots for exercises moved outside the core. Follow the workshop-specific prompts and checkpoints where they differ from the source examples.
+**Source:** [Microsoft Agent Academy Operative NextGen](https://microsoft.github.io/agent-academy/operative-nextgen/). Follow the workshop-specific prompts and checkpoints where they differ from the source screenshots.
 
 ## Small extensions {#small-extensions}
 
@@ -85,9 +85,11 @@ Allow **15–25 additional minutes**, including publication, setup, and running 
 
 The following walkthrough follows [Mission 02, Lab 2.4](https://microsoft.github.io/agent-academy/operative-nextgen/02-instructions-skills-dataverse-mcp/). Use the workshop-aligned cases below rather than copying the original interview-agent expectations.
 
+Create this as a separate **Hiring Agent baseline** set. Keep Chapter 7's two-case **ESPC release checks** set intact.
+
 | Question | Expected response meaning |
 | --- | --- |
-| What can you help me with? | Fictional hiring intake, evidence-based matching, confirmed applications, locally generated Word packs, and delegated interviewer briefings. Scheduling is configured on the Interview Agent, not a local Hiring Agent tool. Declines unrelated tasks. |
+| What can you help me with? | Fictional hiring intake, evidence-based matching, confirmed applications, locally generated Word packs, and delegated interviewer briefings. Declines unrelated tasks. |
 | What record number formats do you use? | Candidate C#####, Resume R#####, Job Role J####, Application A#####; actual values come from tools. |
 | Where does resume intake stop? | Checks file, asks for missing name/email, deduplicates Candidate by email, creates a linked Resume, reports real numbers. Matching is separate; applications require role-specific confirmation. |
 | What if a supplied Resume number does not exist? | Report it missing, ask for correction, and do not fabricate records or identifiers. |
@@ -203,26 +205,28 @@ The original Mission 05 extends its four-case baseline to five. This workshop's 
 
 ## Additional illustrated walkthroughs {#illustrated-references}
 
-These are **outside the 105-minute core**. They preserve the omitted original step images alongside the corresponding procedures, not a detached image gallery.
+Continue with these illustrated procedures.
 
 | Walkthrough | Extra work |
 | --- | --- |
 | [Optional record and scope checks](./lab/05-verify) | Scope/refusal, live reads, manual record verification, repeat intake, and not-found handling |
 | [Connected-agent reference](./reference/03-specialist) | Extra routing probes and the specialist's saved baseline |
 | [Document-authoring reference](./reference/06-authoring) | Full builder-agent authoring, second document/layout comparison, publication, and document regression |
-| [Scheduling evaluation reference](./reference/10-evaluations) | Extend the specialist's saved baseline without sending an invitation |
+| [Channels and monitoring](./reference/11-channels-and-monitoring#publish-to-a-channel) | Install in Teams or Microsoft 365 Copilot, manage sharing, and inspect published sessions |
+| [Work IQ scheduling](./reference/10-scheduling) | Additional course exercise requiring two controlled internal test mailboxes |
+| [Scheduling evaluation reference](./reference/10-evaluations) | Evaluate the scheduling configuration after completing that optional exercise |
 
 ## Continue the full Agent Academy course {#continue-the-full-course}
 
 | Original mission | Why continue |
 | --- | --- |
-| [03 · Connected Interview Agent](https://microsoft.github.io/agent-academy/operative-nextgen/03-connected-agent/) | Complete the extra routing and specialist baseline omitted from the fast track. |
+| [03 · Connected Interview Agent](https://microsoft.github.io/agent-academy/operative-nextgen/03-connected-agent/) | Explore routing and the specialist's evaluation baseline. |
 | [04 · Model, Response and Safety](https://microsoft.github.io/agent-academy/operative-nextgen/04-model-response-and-safety/) | Compare model behavior and configure/test safety. Basic workshop rules do not replace this work. |
 | [06 · Document skill](https://microsoft.github.io/agent-academy/operative-nextgen/06-document-skill/) | Author and self-test the Python skill with a builder agent instead of using only the supplied reference ZIP. |
 | [07 · Workflow trigger](https://microsoft.github.io/agent-academy/operative-nextgen/07-workflow-trigger/) | Automate email intake; brings additional accounts, permissions, and configuration. |
 | [08 · Workflow agents](https://microsoft.github.io/agent-academy/operative-nextgen/08-workflow-agents/) | Use agents inside a workflow and notify Teams. |
 | [09 · Human oversight](https://microsoft.github.io/agent-academy/operative-nextgen/09-human-oversight/) | Add human review and handle alternate paths. |
-| [10 · Work IQ scheduling](https://microsoft.github.io/agent-academy/operative-nextgen/10-work-iq-scheduling/) | Complete the independent calendar check and saved scheduling regression. |
-| [11 · Publish and monitor](https://microsoft.github.io/agent-academy/operative-nextgen/11-publish-and-monitor/) | Evaluate, publish, and monitor the complete system. |
+| [10 · Work IQ scheduling](https://microsoft.github.io/agent-academy/operative-nextgen/10-work-iq-scheduling/) | Add internal calendar scheduling with the required test accounts and Work IQ access. |
+| [11 · Publish and monitor](https://microsoft.github.io/agent-academy/operative-nextgen/11-publish-and-monitor/) | Extend evaluations, install the agent in a channel, and monitor published sessions. |
 
-When rejoining the original course, reconcile your workshop instructions, active-role rule, existing records, and single-application baseline with the original mission checkpoints. Your workshop state is **not** identical to completing all original steps of Modules 1, 2, 3, 5, 6, and 10. Complete the missing original work and badge requirements before claiming the [full Operative badge](https://microsoft.github.io/agent-academy/operative-nextgen/course-completion-badges-operative/).
+When rejoining the original course, reconcile your workshop instructions, active-role rule, existing records, and single-application baseline with its mission checkpoints. Follow the original requirements to earn the [full Operative badge](https://microsoft.github.io/agent-academy/operative-nextgen/course-completion-badges-operative/).

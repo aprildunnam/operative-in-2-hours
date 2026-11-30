@@ -1,6 +1,6 @@
 # Field kit
 
-Download these files locally before starting. **Do not import anything before the workshop** unless the facilitator explicitly changes the plan.
+Use these files as directed in the lab.
 
 | File | Use |
 | --- | --- |
@@ -17,7 +17,7 @@ Download these files locally before starting. **Do not import anything before th
 | [application-handling instructions](/downloads/application-handling.txt) | Paste into the skill's Instructions field |
 | [interview-prep-document-skill.zip](/downloads/interview-prep-document-skill.zip) | Upload this unchanged reference ZIP as a skill in Chapter 6 |
 | [Document-routing instructions](/downloads/document-routing.txt) | Append to the Hiring Agent's Instructions |
-| [Scheduling instructions](/downloads/scheduling-instructions.txt) | Append to the Interview Agent's Instructions |
+| [Release instructions](/downloads/release-instructions.txt) | Append to the Hiring Agent's Instructions in Chapter 7 |
 | [Reference input JSON](/downloads/interview_input.sample.json) | Optional code-learning example, not your actual application data |
 | <a href="/operative-in-2-hours/downloads/interview_prep.sample.docx" download>Reference Word document</a> | Optional example, not proof of your generated result |
 
@@ -29,4 +29,4 @@ Microsoft assets are pinned to the revision in [Credits](./credits), rather than
 
 ## Screenshot convention
 
-All **162 original lab images** from Modules **01, 02, 03, 05, 06, and 10** are retained alongside the matching core steps or [optional walkthroughs](./extensions#illustrated-references). They are **reference images from Agent Academy**, not captures of your tenant or proof that this adaptation has been live-tested. Original examples may show different prompts, capabilities, or record counts; follow the workshop text and captions. Preview interfaces and labels can change. If the UI differs, use the expected result and [troubleshooting](./troubleshooting); do not substitute the classic experience.
+Original Agent Academy images appear alongside the matching steps and [optional walkthroughs](./extensions#illustrated-references). Examples may show different prompts, capabilities, or record counts; follow the workshop text and captions. These are source reference images, not captures of your tenant. Preview interfaces and labels can change. If the UI differs, use the expected result and [troubleshooting](./troubleshooting).

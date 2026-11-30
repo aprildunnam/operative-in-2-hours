@@ -2,13 +2,13 @@
 
 **[Open the workshop](https://aprildunnam.github.io/operative-in-2-hours/)**
 
-A **105-minute fast track** through Microsoft Agent Academy Operative NextGen **Modules 1, 2, 3, 5, 6, and 10**, inside a two-hour conference session. Attendees import the solution/data, build two connected agents, intake and match a resume, create one confirmed application, generate an interview-prep Word document, and book one supervised internal test meeting.
+An ESPC26 hands-on workshop based on Microsoft Agent Academy Operative NextGen **Modules 1, 2, 3, 5, 6, and 11**. Import the solution and data, build two connected agents, process a fictional resume, create a confirmed application, generate an interview-prep Word document, then evaluate and publish the Hiring Agent.
 
-**Adapted from [Microsoft Agent Academy](https://microsoft.github.io/agent-academy/operative-nextgen/).** This is not the full curriculum or an Operative badge qualification.
+**Adapted from [Microsoft Agent Academy](https://microsoft.github.io/agent-academy/operative-nextgen/).** Continue the original course for its full curriculum and badge.
 
-## Core workshop
+## Workshop chapters
 
-| Chapter | Source module | Target |
+| Chapter | Source module | Time |
 | --- | --- | --- |
 | [1. Import the foundation](docs/lab/01-foundation.md) | 1 | 25 min |
 | [2. Create the Hiring Agent](docs/lab/02-agent.md) | 1 | 8 min |
@@ -16,13 +16,9 @@ A **105-minute fast track** through Microsoft Agent Academy Operative NextGen **
 | [4. Connect the Interview Agent](docs/lab/04-connected-agent.md) | 3 | 15 min |
 | [5. Intake, match, and apply](docs/lab/04-pipeline.md) | 5 | 20 min |
 | [6. Generate the document](docs/lab/06-document.md) | 6 | 10 min |
-| [7. Schedule the prep meeting](docs/lab/07-scheduling.md) | 10 | 15 min |
+| [7. Evaluate and publish](docs/lab/07-evaluate-and-publish.md) | 11 | 15 min |
 
-We use Agent Academy's **reference document-skill ZIP**, not an in-session Skill Builder. Repeated Power Apps record inspections, scope/error/deduplication tests, saved evaluations, multiple document generations, and independent calendar probes are **outside the core**. Each retained numbered UI step includes an original source screenshot; all **162 original images** remain in the core or optional references.
-
-**No pre-imported solution or agent is required.** A working Dataverse environment, licenses/credits, permissions to create and publish agents, harness/model access, Dataverse MCP, Work IQ People/Calendar, and **two controlled internal test identities with provisioned Outlook mailboxes** must be ready before arrival. Read [prerequisites](docs/index.md) and the [facilitator guide](docs/facilitator.md).
-
-**105 minutes is an aggressive planning target, not a measured result.** The original six missions total 275 minutes. The shortened lab has not been run end-to-end in a live tenant or timed with a class. A timed rehearsal is required before promising the complete outcome.
+Each numbered workshop step includes an original source screenshot. The [field kit](docs/downloads.md) contains the solution, sample data, text procedures, and Agent Academy's reference document-skill ZIP.
 
 ## Run locally
 
@@ -42,6 +38,6 @@ VitePress uses `/operative-in-2-hours/` as its base path. GitHub Actions builds 
 
 ## Supporting material
 
-[Field kit](docs/downloads.md) · [Troubleshooting](docs/troubleshooting.md) · [Optional practice](docs/extensions.md) · [Credits and source revision](docs/credits.md)
+[Troubleshooting](docs/troubleshooting.md) · [Optional practice](docs/extensions.md) · [Facilitator guide](docs/facilitator.md) · [Credits and source revision](docs/credits.md)
 
 ESPC styling follows the supplied speaker template. The deck is not modified or republished. Microsoft-derived materials retain the [MIT license](LICENSE); event branding is excluded.

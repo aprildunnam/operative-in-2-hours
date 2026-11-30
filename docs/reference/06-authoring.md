@@ -6,7 +6,7 @@ The [core document chapter](../lab/06-document) uses the supplied reference ZIP.
 
 These are source procedures, not new runtime validation evidence. Review and test generated code before use. The original source includes the [full layout and package explanation](https://microsoft.github.io/agent-academy/operative-nextgen/06-document-skill/#the-document-template). After authoring, compare your package with the reference; do not replace the working core skill without reviewing the differences.
 
-For the evaluation section, first create the [optional five-case Hiring Agent baseline](../extensions#saved-evaluation-baseline), then add the sixth document case. Its judge cannot open a DOCX or verify its bytes/layout. Publishing the Hiring Agent is optional deployment work, not needed for core Preview.
+For the evaluation section, first create the [optional five-case Hiring Agent baseline](../extensions#saved-evaluation-baseline), then add the sixth document case. Keep it separate from **ESPC release checks**. Its judge cannot open a DOCX or verify its bytes/layout.
 
 **Source:** [Agent Academy Module 06](https://microsoft.github.io/agent-academy/operative-nextgen/06-document-skill/), pinned revision [0726a031](https://github.com/microsoft/agent-academy/tree/0726a031369829ebc22938207cc04bab7819c6d8). Selected MIT-licensed source sections retain original step images; local links and workshop caveats are adapted. Follow the core's safeguards and actual IDs when examples differ.
 

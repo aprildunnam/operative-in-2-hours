@@ -7,11 +7,9 @@ next:
 
 <div class="timebox">25 minutes · Lab clock 0–25 · Source Module 01</div>
 
-Import the solution and seed data yourself. **Hiring Hub is used here for CSV import only**; the later core chapters do not repeatedly reopen it to check records.
+Import the solution and load the sample roles and evaluation criteria into Hiring Hub.
 
-::: warning Before starting
-Use your prepared **non-production Dataverse environment**. Tenant/environment creation, licenses, and administrative approvals are prerequisites, not activities that fit inside this lab. Each numbered UI step below includes its original Agent Academy screenshot.
-:::
+Use your assigned **non-production Dataverse environment**.
 
 ## Import and publish {#import-and-publish}
 
@@ -107,10 +105,10 @@ Download both CSVs and Avery's resume from the [field kit](../downloads) while t
 
     ![Agent Academy: Job Title selected for lookup matching](../public/images/m01-1-2-13-jobrole-lookup-mapped.png)
 
-1. Select **Finish Import**, then **Done**. Refresh until **25 criteria** appear. You are finished with Hiring Hub for the core workshop.
+1. Select **Finish Import**, then **Done**. Refresh until **25 criteria** appear.
 
     ![Agent Academy: twenty-five imported criteria](../public/images/m01-1-2-14-evaluation-criteria-grid.png)
 
-**Minimum checkpoint:** solution import and publication succeeded; both CSV imports succeeded, with 5 roles and 25 criteria. Do not retry an import without checking its job status. Detailed row/weight inspections are [optional verification](./05-verify), not another in-room exercise.
+**Checkpoint:** solution import and publication succeeded; both CSV imports succeeded, with 5 roles and 25 criteria. Do not retry an import without checking its job status.
 
 **[Continue: Create the Hiring Agent →](./02-agent)**

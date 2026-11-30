@@ -2,7 +2,7 @@
 
 <div class="timebox">12 minutes · Lab clock 33–45 · Source Module 02</div>
 
-Instructions define the agent's boundaries. A skill supplies a procedure; a tool supplies the actual capability. Add one intake skill and its live data connection. **Skip separate test chats and saved evaluations**; we exercise this connection in the real tasks that follow.
+Instructions define the agent's boundaries. A skill supplies a procedure; a tool supplies the actual capability. Add the intake skill and its live data connection.
 
 ## Add resume-intake {#create-resume-intake}
 
@@ -74,6 +74,6 @@ Instructions define the agent's boundaries. A skill supplies a procedure; a tool
 
     ![Agent Academy: restricted Dataverse actions](../public/images/m02-2-2-6-dataverse-mcp-selected.png)
 
-**Minimum checkpoint:** the saved agent has `resume-intake` and the restricted **User** connection. If MCP is missing, resolve its environment/policy prerequisites with the administrator. The next chapters use the real connection; there is no extra query/evaluation exercise here.
+**Checkpoint:** the saved agent has `resume-intake` and the restricted **User** connection. If MCP is missing, resolve its environment/policy prerequisites with the administrator.
 
 **[Continue: Connect the Interview Agent →](./04-connected-agent)**

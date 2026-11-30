@@ -2,9 +2,9 @@
 
 <div class="timebox">20 minutes · Lab clock 60–80 · Source Module 05</div>
 
-Use **one resume, one matching request, and one confirmed application**. Stay in Copilot Studio: **no opening Hiring Hub, baseline-grid checks, record-count checks, duplicate-intake runs, or not-found tests** in this core chapter.
+Process Avery's resume, compare it with the live role criteria, and create a confirmed application.
 
-The original screenshots sometimes show two applications. This fast track creates **one**; follow the workshop prompts and actual returned IDs, not screenshot values.
+The original screenshots sometimes show two applications. This workshop creates **one**; follow the prompts and actual returned IDs, not screenshot values.
 
 ## Intake Avery {#intake-one-resume}
 
@@ -21,7 +21,7 @@ The original screenshots sometimes show two applications. This fast track create
 
     ![Agent Academy: linked Candidate and Resume reported in Preview](../public/images/m05-5-1-4-intake-created.png)
 
-**Minimum check:** the actual tool operation succeeded and returned real record IDs. If a call fails or times out, stop and inspect the operation before retrying a write. Do not invent IDs or assume a timeout means nothing was saved.
+**Check:** the actual tool operation succeeded and returned real record IDs. If a call fails or times out, stop and inspect the operation before retrying a write. Do not invent IDs or assume a timeout means nothing was saved.
 
 ## Add matching and use it once {#build-role-matching}
 
@@ -52,7 +52,7 @@ The original screenshots sometimes show two applications. This fast track create
     on resume R#####? Show the weighted scoring and rank all active roles.
     ```
 
-    The rubric uses **Strong 1.0, Moderate 0.6, Weak 0.3, Missing 0.0**. Each criterion contributes **weight × factor**. The output should explain the evidence and rank the five live roles; evidence judgments can vary. We skip the unconstrained comparison and separate arithmetic exercise.
+    The rubric uses **Strong 1.0, Moderate 0.6, Weak 0.3, Missing 0.0**. Each criterion contributes **weight × factor**. The output should explain the evidence and rank the five live roles; evidence judgments can vary.
 
     ![Agent Academy: weighted matching and ranked recommendation](../public/images/m05-5-4-5-rubric-role-match.png)
 
@@ -78,7 +78,7 @@ The original screenshots sometimes show two applications. This fast track create
 
     ![Agent Academy: intake, matching, and application-handling skills](../public/images/m05-5-5-3-build-42-three-skills.png)
 
-1. In **Preview → New chat**, replace `R#####` with your real Resume number and send this explicit confirmation. Keep the actual **Application A#####** number returned by the successful operation.
+1. In **Preview → New chat**, replace `R#####` with your real Resume number and send this explicit confirmation. Keep the actual **Application A#####** and **Developer Job Role J####** numbers returned by the successful operation.
 
     ```text
     I confirm: create one Job Application using resume R##### for the
@@ -89,6 +89,6 @@ The original screenshots sometimes show two applications. This fast track create
 
     ![Agent Academy: confirmed application result; the original creates two, while this workshop creates one](../public/images/m05-5-5-4-build-12-jobapp-result.png)
 
-**Minimum checkpoint:** you have an actual **A#####** for Avery's Developer application. No extra listing prompt or Power Apps verification loop is required. The application procedure still checks for duplicates internally; omitting a repeat test does not remove that safeguard.
+**Checkpoint:** you have the actual **A#####** for Avery's Developer application and its **J####** role number. You will use these in the document and evaluation chapters.
 
 **[Continue: Generate the interview-prep document →](./06-document)**
