@@ -2,6 +2,8 @@
 
 A **105-minute hands-on workshop** inside a two-hour session: build a hiring agent with instructions, skills, and live Dataverse tools. Participants import their own solution and sample data during the lab.
 
+**[Open the workshop site](https://aprildunnam.github.io/operative-in-2-hours/)**
+
 **Adapted from [Microsoft Agent Academy: Operative NextGen](https://microsoft.github.io/agent-academy/operative-nextgen/), Missions 01, 02, and 05.** This is a shortened conference workshop, not the complete course or an Operative badge qualification.
 
 ## Workshop
