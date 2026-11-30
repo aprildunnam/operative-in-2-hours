@@ -4,7 +4,7 @@
 
 Use [Publish to a channel](#publish-to-a-channel) to install your agent in Teams or Microsoft 365 Copilot and then inspect its published sessions. Sharing with another person is optional; you can install it for yourself. Monitor activity can take up to 30 minutes to appear.
 
-The evaluation examples below document the **full Agent Academy configuration**, including larger suites and Work IQ bindings. Use them with the corresponding original course setup. The workshop's two-case **Hiring Agent + User Dataverse** procedure is in [Chapter 7](../lab/07-evaluate-and-publish); it does not require these suites or Work IQ. Keep workshop instructions intact when following versioning examples.
+The evaluation examples below document the **full Agent Academy configuration**, including larger suites and Work IQ bindings. Use them with the corresponding original course setup. The workshop's two-case **Hiring Agent + User Dataverse** procedure is in the [optional evaluation lab](../lab/07-evaluate-and-publish); it does not require these suites or Work IQ. Keep workshop instructions intact when following versioning examples.
 
 **Source:** [Agent Academy Module 11](https://microsoft.github.io/agent-academy/operative-nextgen/11-publish-and-monitor/), pinned revision [0726a031](https://github.com/microsoft/agent-academy/tree/0726a031369829ebc22938207cc04bab7819c6d8). Selected MIT-licensed source sections retain every original step image. Links, versioning guidance, and workflow conditions are adapted.
 
@@ -120,7 +120,7 @@ Once the agent is installed from a store card, the person using it has whatever 
 
 ### 11.4 Publish to Microsoft 365 Copilot and Teams
 
-After publishing the Hiring Agent in Chapter 7, add a **channel** or **chat trigger** to make it available outside Studio. Use a training tenant with the applicable Teams or Microsoft 365 Copilot access and app-installation permissions. A second user is not needed to install it for yourself.
+After publishing the Hiring Agent in the optional release lab, add a **channel** or **chat trigger** to make it available outside Studio. Use a training tenant with the applicable Teams or Microsoft 365 Copilot access and app-installation permissions. A second user is not needed to install it for yourself.
 
 In the left navigation, select **Agents** and open the **Hiring Agent**. On **Build**, your agent will show either **Triggers** or **Channels**. The instructions below differ slightly depending on which you see. Follow the matching section, then continue with **Publish and open the agent**.
 

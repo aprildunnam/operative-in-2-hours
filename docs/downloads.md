@@ -17,7 +17,7 @@ Use these files as directed in the lab.
 | [application-handling instructions](/downloads/application-handling.txt) | Paste into the skill's Instructions field |
 | [interview-prep-document-skill.zip](/downloads/interview-prep-document-skill.zip) | Upload this unchanged reference ZIP as a skill in Chapter 6 |
 | [Document-routing instructions](/downloads/document-routing.txt) | Append to the Hiring Agent's Instructions |
-| [Release instructions](/downloads/release-instructions.txt) | Append to the Hiring Agent's Instructions in Chapter 7 |
+| [Release instructions](/downloads/release-instructions.txt) | For the optional Evaluate and publish lab |
 | [Reference input JSON](/downloads/interview_input.sample.json) | Optional code-learning example, not your actual application data |
 | <a href="/operative-in-2-hours/downloads/interview_prep.sample.docx" download>Reference Word document</a> | Optional example, not proof of your generated result |
 

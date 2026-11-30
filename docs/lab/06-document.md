@@ -1,3 +1,6 @@
+---
+next: false
+---
 # 6. Generate the interview-prep document
 
 <div class="timebox">10 minutes · Lab clock 80–90 · Source Module 06</div>
@@ -44,4 +47,13 @@ The model prepares grounded content; bundled Python controls the Word document's
 
 **Checkpoint:** a real, downloadable Word document for your **A#####**. If the skill or `python-docx` is unavailable, report the failure; do not substitute a generic chat answer or try a network package install.
 
-**[Continue: Evaluate and publish →](./07-evaluate-and-publish)**
+## Workshop complete {#workshop-complete}
+
+You got hands-on with the **Microsoft Copilot Harness**, built a **multi-agent system**, and extended it with **skills and MCP integration** to work with live data and generate a document.
+
+If you have time, continue with **[Optional: Evaluate and publish →](./07-evaluate-and-publish)**.
+
+## Keep learning {#keep-learning}
+
+- [Explore more on Agent Academy](https://aka.ms/agent-academy)
+- [Learn more with April](https://learnwithapril.com)

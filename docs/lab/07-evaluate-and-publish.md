@@ -1,8 +1,11 @@
-# 7. Evaluate and publish
+---
+next: false
+---
+# Optional: Evaluate and publish
 
-<div class="timebox">15 minutes · Lab clock 90–105 · Source Module 11</div>
+<div class="timebox">Optional · 15 minutes · Source Module 11</div>
 
-Create a reusable evaluation set, check that the agent follows its rules and reads live data, then publish your release.
+Continue here if you have time or return after the workshop. Create a reusable evaluation set, check that the agent follows its rules and reads live data, then publish your release.
 
 ## Identify the release {#identify-the-release}
 
@@ -104,10 +107,15 @@ If a case fails, inspect the actual response and trace, fix the agent, connectio
 
 Publishing in Studio is different from installing the agent in Teams or Microsoft 365 Copilot. For that next step, use the [channel and monitoring walkthrough](../reference/11-channels-and-monitoring#publish-to-a-channel).
 
-## Mission complete {#mission-complete}
+## Optional lab complete {#mission-complete}
 
 You got hands-on with the **Microsoft Copilot Harness**: built a **multi-agent system**, extended it with **skills and MCP integration**, and used **evaluations and tool traces** to check its behavior before publishing.
 
 The hiring scenario is one example. Take the same orchestrator, specialist, skill, tool, and evaluation patterns into your own scenarios.
 
 Continue with [Agent Academy and optional exercises](../extensions) or follow the [cleanup guidance](./05-verify#cleanup) if you are finished with the environment.
+
+## Keep learning {#keep-learning}
+
+- [Explore more on Agent Academy](https://aka.ms/agent-academy)
+- [Learn more with April](https://learnwithapril.com)

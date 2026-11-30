@@ -85,7 +85,7 @@ Allow **15–25 additional minutes**, including publication, setup, and running 
 
 The following walkthrough follows [Mission 02, Lab 2.4](https://microsoft.github.io/agent-academy/operative-nextgen/02-instructions-skills-dataverse-mcp/). Use the workshop-aligned cases below rather than copying the original interview-agent expectations.
 
-Create this as a separate **Hiring Agent baseline** set. Keep Chapter 7's two-case **ESPC release checks** set intact.
+Create this as a separate **Hiring Agent baseline** set. If you completed the [optional evaluation lab](./lab/07-evaluate-and-publish), keep its two-case **ESPC release checks** set intact.
 
 | Question | Expected response meaning |
 | --- | --- |
@@ -209,6 +209,7 @@ Continue with these illustrated procedures.
 
 | Walkthrough | Extra work |
 | --- | --- |
+| [Evaluate and publish](./lab/07-evaluate-and-publish) | Optional two-case release evaluation, trace inspection, and Studio publication |
 | [Optional record and scope checks](./lab/05-verify) | Scope/refusal, live reads, manual record verification, repeat intake, and not-found handling |
 | [Connected-agent reference](./reference/03-specialist) | Extra routing probes and the specialist's saved baseline |
 | [Document-authoring reference](./reference/06-authoring) | Full builder-agent authoring, second document/layout comparison, publication, and document regression |

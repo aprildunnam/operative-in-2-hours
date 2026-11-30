@@ -2,6 +2,6 @@
 prev: false
 next: false
 ---
-# Chapter 7
+# Optional lab
 
-**[Continue to Evaluate and publish →](./07-evaluate-and-publish)**
+**[Optional: Evaluate and publish →](./07-evaluate-and-publish)**

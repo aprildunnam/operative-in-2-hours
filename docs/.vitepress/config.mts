@@ -2,7 +2,7 @@ import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   title: 'Operative in 2 Hours',
-  description: 'Get hands-on with the Microsoft Copilot Harness: build a multi-agent system with skills, MCP integration, and evaluations at ESPC26.',
+  description: 'Get hands-on with the Microsoft Copilot Harness: build a multi-agent system with skills and MCP integration, plus optional evaluations and publishing at ESPC26.',
   base: '/operative-in-2-hours/',
   appearance: 'dark',
   cleanUrls: true,
@@ -25,8 +25,15 @@ export default defineConfig({
           { text: '3. Skills & live data · 12 min', link: '/lab/03-skills-and-data' },
           { text: '4. Connected specialist · 15 min', link: '/lab/04-connected-agent' },
           { text: '5. Intake, match & apply · 20 min', link: '/lab/04-pipeline' },
-          { text: '6. Generate the document · 10 min', link: '/lab/06-document' },
-          { text: '7. Evaluate & publish · 15 min', link: '/lab/07-evaluate-and-publish' }
+          { text: '6. Generate the document · 10 min', link: '/lab/06-document' }
+        ]
+      },
+      {
+        text: 'Optional labs',
+        items: [
+          { text: 'Evaluate & publish · 15 min', link: '/lab/07-evaluate-and-publish' },
+          { text: 'More practice & Agent Academy', link: '/extensions' },
+          { text: 'Record checks', link: '/lab/05-verify' }
         ]
       },
       {
@@ -34,8 +41,6 @@ export default defineConfig({
         items: [
           { text: 'Downloads', link: '/downloads' },
           { text: 'Troubleshooting', link: '/troubleshooting' },
-          { text: 'Extensions & Agent Academy', link: '/extensions' },
-          { text: 'Optional record checks', link: '/lab/05-verify' },
           { text: 'Facilitator guide', link: '/facilitator' },
           { text: 'Credits & provenance', link: '/credits' }
         ]

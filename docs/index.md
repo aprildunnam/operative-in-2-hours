@@ -16,15 +16,15 @@ features:
     details: Create an orchestrator and a connected specialist. See how the harness delegates work between them.
   - title: Extend with skills and MCP
     details: Combine reusable procedures and a Python document skill with MCP tools that work with live Dataverse data.
-  - title: Evaluate real behavior
-    details: Run repeatable evaluations, inspect actual tool traces, and publish the agent you built.
+  - title: Go further with evaluations
+    details: In the optional lab, run repeatable evaluations, inspect actual tool traces, and publish your agent.
 ---
 
 ## Hands-on with the Microsoft Copilot Harness
 
-**The goal is to get hands-on with the Microsoft Copilot Harness in Copilot Studio and experience its power by building a multi-agent system with skills, MCP integration, and evaluations.**
+**The goal is to get hands-on with the Microsoft Copilot Harness in Copilot Studio and experience its power by building a multi-agent system with skills and MCP integration, with optional evaluations and publishing.**
 
-A fictional hiring scenario gives you a practical way to explore those building blocks. You will connect a Hiring Agent to an interview specialist, use skills and live data to process a resume and generate a Word document, then evaluate the agent's behavior and publish it. The patterns you learn apply beyond this scenario.
+A fictional hiring scenario gives you a practical way to explore those building blocks. You will connect a Hiring Agent to an interview specialist, then use skills and live data to process a resume and generate a Word document. If you have time, continue with the optional evaluation and publishing lab. The patterns you learn apply beyond this scenario.
 
 The sample data is fictional. A fit score supports human review; it is not a hiring decision.
 
@@ -38,12 +38,22 @@ The sample data is fictional. A fit score supports human review; it is not a hir
 | [4. Connect the Interview Agent](./lab/04-connected-agent) | 3 | 15 min |
 | [5. Intake, match, and apply](./lab/04-pipeline) | 5 | 20 min |
 | [6. Generate the document](./lab/06-document) | 6 | 10 min |
-| [7. Evaluate and publish](./lab/07-evaluate-and-publish) | 11 | 15 min |
+
+### Optional lab
+
+| Lab | Source module | Time |
+| --- | --- | --- |
+| [Evaluate and publish](./lab/07-evaluate-and-publish) | 11 | 15 min |
 
 ## Built on Agent Academy
 
-Adapted from **[Microsoft Agent Academy Operative NextGen](https://microsoft.github.io/agent-academy/operative-nextgen/), Modules 1, 2, 3, 5, 6, and 11**. Agent Academy supplies the scenario, solution, sample data, skill procedures, and original step images.
+Adapted from **[Microsoft Agent Academy Operative NextGen](https://microsoft.github.io/agent-academy/operative-nextgen/), Modules 1, 2, 3, 5, and 6**, with **Module 11** as an optional lab. Agent Academy supplies the scenario, solution, sample data, skill procedures, and original step images.
 
 Continue the [full course](https://microsoft.github.io/agent-academy/operative-nextgen/) for more skill authoring, evaluations, safety, automation, and monitoring. This workshop does not award the full Operative badge. [Credits and source details](./credits).
 
 **[Start: Import the foundation →](./lab/01-foundation)**
+
+## Keep learning
+
+- [Explore more on Agent Academy](https://aka.ms/agent-academy)
+- [Learn more with April](https://learnwithapril.com)

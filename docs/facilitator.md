@@ -2,7 +2,7 @@
 
 ## Workshop goal {#workshop-goal}
 
-Lead with **hands-on experience of the Microsoft Copilot Harness in Copilot Studio**. Participants build a multi-agent system to see how specialist agents, skills, MCP integration, and evaluations work together. The hiring scenario is the learning vehicle, not the main learning objective.
+Lead with **hands-on experience of the Microsoft Copilot Harness in Copilot Studio**. Participants build a multi-agent system to see how specialist agents, skills, and MCP integration work together, with an optional evaluation and publishing lab. The hiring scenario is the learning vehicle, not the main learning objective.
 
 Connect each milestone to a reusable capability: the harness orchestrates and delegates; skills provide focused procedures and code-backed document generation; MCP tools connect agents to live data and actions; evaluations and traces help verify actual behavior. Close by reinforcing how participants can apply these building blocks to their own scenarios.
 
@@ -17,14 +17,14 @@ Connect each milestone to a reusable capability: the harness orchestrates and de
 | 55–70 | 45–60 | Build, publish, and connect the specialist; generate a briefing |
 | 70–90 | 60–80 | Avery intake, matching, and a confirmed Developer application |
 | 90–100 | 80–90 | Install the document skill, append routing, generate/open the Word pack |
-| 100–115 | 90–105 | Version, two evaluation cases, inspect results, publish |
-| 115–120 | — | Connect the capabilities to participants' own scenarios; questions and Agent Academy continuation |
+| 100–115 | — | Optional: evaluate and publish, or use the time for practice and questions |
+| 115–120 | — | Connect the capabilities to participants' own scenarios; questions and Keep learning links |
 
 Timings are estimates. Rehearse the full sequence in a representative environment, including model/tool waits and evaluation execution, before using them as a completion promise.
 
-## Evaluation and publication {#evaluation-and-publication}
+## Optional evaluation and publication {#evaluation-and-publication}
 
-Chapter 7 creates `ESPC release checks` from scratch with **two cases**:
+The workshop is complete after Chapter 6. The optional [Evaluate and publish](./lab/07-evaluate-and-publish) lab creates `ESPC release checks` from scratch with **two cases**:
 
 | Case | Expected evidence |
 | --- | --- |
@@ -37,13 +37,13 @@ The version is added before the run. Append the release block; do not replace th
 
 If a tenant requires an initial Studio publication to enable Evaluate, publish within Studio to initialize it, run the checks, and return to the final publication after both pass. Do not add a channel, share access, or treat that initial publication as release approval.
 
-The workshop ends with **publication in Copilot Studio**, not a claim that the agent was installed or tested in a user-facing channel. Teams/Microsoft 365 installation and Monitor are [optional continuation](./reference/11-channels-and-monitoring#publish-to-a-channel). Those require the applicable account access and policies. Preview conversations do not appear in Monitor; published activity can take up to 30 minutes to appear.
+The optional lab ends with **publication in Copilot Studio**, not a claim that the agent was installed or tested in a user-facing channel. Teams/Microsoft 365 installation and Monitor are [further continuation](./reference/11-channels-and-monitoring#publish-to-a-channel). Those require the applicable account access and policies. Preview conversations do not appear in Monitor; published activity can take up to 30 minutes to appear.
 
 ## Dependency decisions {#dependencies}
 
-The selected modules are **1, 2, 3, 5, 6, and 11**. Evaluation and Studio publication operate on the agents and data already built; they do not depend on the email-intake workflows or Work IQ. No second mailbox is needed for the workshop.
+The workshop uses **Modules 1, 2, 3, 5, and 6**, with **Module 11 optional**. Evaluation and Studio publication operate on the agents and data already built; they do not depend on the email-intake workflows or Work IQ. No second mailbox is needed for the workshop.
 
-The specialist still needs its **Maker-authenticated, three-action read-only Dataverse connection**, the connect toggle, and successful publication. Reads inherit the maker identity's data privileges. Keep the controlled environment and avoid broad sharing.
+The specialist still needs its **Maker-authenticated, three-action read-only Dataverse connection**, the connect toggle, and successful publication in Chapter 4 so the Hiring Agent can connect to it. Making the Hiring Agent's release lab optional does not change this requirement. Reads inherit the maker identity's data privileges. Keep the controlled environment and avoid broad sharing.
 
 The document chapter uses Agent Academy's supplied reference ZIP. The model prepares grounded content and bundled Python controls layout. This is installation and use of a code-backed skill, not Python authoring.
 
@@ -62,10 +62,15 @@ The document chapter uses Agent Academy's supplied reference ZIP. The model prep
 
 ## Rehearsal {#rehearsal-and-release-gate}
 
-Run the participant path once in a fresh representative environment. Verify the imports and seed relationships, both agent configurations, a real delegated briefing, confirmed application, and downloadable document. Then create the two-case evaluation set, inspect the actual read trace, and publish.
+Run the participant path once in a fresh representative environment. Verify the imports and seed relationships, both agent configurations, a real delegated briefing, confirmed application, and downloadable document. When offering the optional lab, also create the two-case evaluation set, inspect the actual read trace, and publish.
 
 Allow each evaluation case a minute or two plus setup time; failures or retries can exceed the final slot. A two-case demonstration is not a production-readiness assessment. Extend the evaluation suite and governance before real use.
 
 **Status:** source-reviewed; not end-to-end tenant-tested or classroom-timed. Source screenshots are reference material, not validation evidence.
 
 Use the supplied ESPC deck separately for introduction/closing; its required end slide remains untouched.
+
+## Keep learning
+
+- [Explore more on Agent Academy](https://aka.ms/agent-academy)
+- [Learn more with April](https://learnwithapril.com)

@@ -89,6 +89,6 @@ The original screenshots sometimes show two applications. This workshop creates 
 
     ![Agent Academy: confirmed application result; the original creates two, while this workshop creates one](../public/images/m05-5-5-4-build-12-jobapp-result.png)
 
-**Checkpoint:** you have the actual **A#####** for Avery's Developer application and its **J####** role number. You will use these in the document and evaluation chapters.
+**Checkpoint:** you have the actual **A#####** for Avery's Developer application and its **J####** role number. Use the application number in the document chapter and keep the role number for the optional evaluation lab.
 
 **[Continue: Generate the interview-prep document →](./06-document)**

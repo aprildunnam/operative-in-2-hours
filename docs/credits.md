@@ -27,11 +27,11 @@ The upstream repository is [microsoft/agent-academy](https://github.com/microsof
 
 ## Adaptation notes {#adaptation-notes}
 
-The seven workshop chapters draw on **Modules 1, 2, 3, 5, 6, and 11**. Attendees import the solution and data, create both agents, install the reference Python skill, and build a two-case release evaluation set.
+The six workshop chapters draw on **Modules 1, 2, 3, 5, and 6**, with **Module 11** available as an optional evaluation and publishing lab. Attendees import the solution and data, create both agents, and install the reference Python skill. The optional lab adds a two-case release evaluation set.
 
 The text procedures add explicit handling for ambiguous identity, failed or timed-out writes, generated-number reads, invalid criteria weights, and application relationships. Matching uses the sample roles' **Active** status. Fictional-use, privacy, fairness, untrusted-content, and human-confirmation boundaries apply throughout.
 
-The workshop evaluation uses the **Hiring Agent's User connection**, rather than the original Module 11 specialist/Work IQ example. Actual role IDs replace fixed source examples. Evaluation grades and actual tool traces provide different evidence.
+The optional workshop evaluation uses the **Hiring Agent's User connection**, rather than the original Module 11 specialist/Work IQ example. Actual role IDs replace fixed source examples. Evaluation grades and actual tool traces provide different evidence.
 
 All **194 source images** are retained across the workshop and optional illustrated references: **33 + 35 + 33 + 27 + 18 + 16 + 32** from Modules 01, 02, 03, 05, 06, 10, and 11. The optional Module 10 material is separate from the workshop. Captions identify differences in prompts, agent identities, and case counts. Field-location images are reused where necessary.
 
