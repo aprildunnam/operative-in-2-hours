@@ -54,4 +54,8 @@ Original screenshots show the source course's wording. **Paste the workshop text
 
 **Checkpoint:** Hiring Agent is saved in **Operative** with the correct schema name.
 
-**[Continue: Skills and live data →](./03-skills-and-data)**
+<div class="lab-actions">
+
+[Continue: Skills and live data →](./03-skills-and-data)
+
+</div>

@@ -11,6 +11,7 @@
   --vp-c-brand-soft: #00b8e71a;
   --vp-font-family-base: Arial, "Segoe UI", sans-serif;
   --vp-font-family-mono: Consolas, "Courier New", monospace;
+  --vp-code-font-size: 15px;
   --vp-home-hero-name-color: var(--espc-ice);
   --vp-home-hero-image-background-image: none;
 }
@@ -49,6 +50,122 @@
   color: var(--espc-navy);
 }
 
+.VPHero .VPButton.medium {
+  min-height: 56px;
+  padding: 14px 28px;
+  border-radius: 10px;
+  font-size: 18px;
+  line-height: 26px;
+}
+
+.VPHero .VPButton.brand:hover {
+  background: var(--espc-ice);
+  border-color: var(--espc-ice);
+}
+
+.VPHero .VPButton.alt:hover {
+  background: var(--espc-ice);
+}
+
+.VPFeature .title {
+  font-size: 20px;
+  line-height: 28px;
+}
+
+.VPFeature .details {
+  font-size: 17px;
+  line-height: 28px;
+}
+
+.vp-doc {
+  font-size: 18px;
+}
+
+.vp-doc p,
+.vp-doc li {
+  line-height: 1.75;
+}
+
+.vp-doc h1 {
+  font-size: 36px;
+  line-height: 1.25;
+}
+
+.vp-doc h2 {
+  font-size: 28px;
+  line-height: 1.35;
+}
+
+.vp-doc h3 {
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+.vp-doc th,
+.vp-doc td,
+.vp-doc .custom-block p {
+  font-size: 16px;
+}
+
+.vp-doc blockquote > p {
+  font-size: inherit;
+}
+
+.VPSidebarItem .text,
+.VPNavBar .VPNavBarMenuLink {
+  font-size: 15px;
+}
+
+.VPDocAsideOutline .outline-link {
+  font-size: 14px;
+}
+
+.VPDocFooter .pager-link .title {
+  font-size: 17px;
+  line-height: 26px;
+}
+
+.vp-doc .lab-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 32px 0;
+}
+
+.vp-doc .lab-actions p {
+  margin: 0;
+  max-width: 100%;
+}
+
+.vp-doc .lab-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 14px 24px;
+  border: 1px solid var(--espc-cyan);
+  border-radius: 10px;
+  background: var(--espc-cyan);
+  color: var(--espc-deep);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+}
+
+.vp-doc .lab-actions a:hover {
+  background: var(--espc-ice);
+  border-color: var(--espc-ice);
+  color: var(--espc-deep);
+}
+
+.vp-doc .lab-actions a:focus-visible,
+.VPHero .VPButton:focus-visible {
+  outline: 3px solid var(--vp-c-brand-1);
+  outline-offset: 4px;
+}
+
 .vp-doc .timebox {
   padding: 16px 20px;
   border: 1px solid var(--vp-c-divider);
@@ -78,6 +195,24 @@
 }
 
 @media (max-width: 640px) {
+  .vp-doc {
+    font-size: 17px;
+  }
+
+  .vp-doc h1 {
+    font-size: 30px;
+  }
+
+  .vp-doc h2 {
+    font-size: 26px;
+  }
+
+  .vp-doc .lab-actions,
+  .vp-doc .lab-actions a,
+  .vp-doc .lab-actions p {
+    width: 100%;
+  }
+
   .VPHero {
     padding: 48px 24px 96px !important;
     background-size: auto 100%;

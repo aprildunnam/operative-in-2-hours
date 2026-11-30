@@ -91,4 +91,8 @@ The original screenshots sometimes show two applications. This workshop creates 
 
 **Checkpoint:** you have the actual **A#####** for Avery's Developer application and its **J####** role number. Use the application number in the document chapter and keep the role number for the optional evaluation lab.
 
-**[Continue: Generate the interview-prep document →](./06-document)**
+<div class="lab-actions">
+
+[Continue: Generate the interview-prep document →](./06-document)
+
+</div>

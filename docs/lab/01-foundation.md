@@ -111,4 +111,8 @@ Download both CSVs and Avery's resume from the [field kit](../downloads) while t
 
 **Checkpoint:** solution import and publication succeeded; both CSV imports succeeded, with 5 roles and 25 criteria. Do not retry an import without checking its job status.
 
-**[Continue: Create the Hiring Agent →](./02-agent)**
+<div class="lab-actions">
+
+[Continue: Create the Hiring Agent →](./02-agent)
+
+</div>

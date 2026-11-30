@@ -6,7 +6,7 @@ hero:
   tagline: "ESPC26 · Hands-on with the Microsoft Copilot Harness"
   actions:
     - theme: brand
-      text: Start your mission
+      text: Start the lab
       link: /lab/01-foundation
     - theme: alt
       text: Get the field kit
@@ -51,7 +51,11 @@ Adapted from **[Microsoft Agent Academy Operative NextGen](https://microsoft.git
 
 Continue the [full course](https://microsoft.github.io/agent-academy/operative-nextgen/) for more skill authoring, evaluations, safety, automation, and monitoring. This workshop does not award the full Operative badge. [Credits and source details](./credits).
 
-**[Start: Import the foundation →](./lab/01-foundation)**
+<div class="lab-actions">
+
+[Start lab: Import the foundation →](./lab/01-foundation)
+
+</div>
 
 ## Keep learning
 

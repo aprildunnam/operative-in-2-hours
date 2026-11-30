@@ -76,4 +76,8 @@ Instructions define the agent's boundaries. A skill supplies a procedure; a tool
 
 **Checkpoint:** the saved agent has `resume-intake` and the restricted **User** connection. If MCP is missing, resolve its environment/policy prerequisites with the administrator.
 
-**[Continue: Connect the Interview Agent →](./04-connected-agent)**
+<div class="lab-actions">
+
+[Continue: Connect the Interview Agent →](./04-connected-agent)
+
+</div>

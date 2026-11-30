@@ -117,4 +117,8 @@ The source experience uses **Maker** for the specialist because delegated agents
 
 **Checkpoint:** a specialist call produced an interview briefing grounded in the live criteria. If the reply invents a nonexistent consent button or lacks data, check the specialist's connection/authentication instead of repeatedly prompting.
 
-**[Continue: Intake, match, and apply →](./04-pipeline)**
+<div class="lab-actions">
+
+[Continue: Intake, match, and apply →](./04-pipeline)
+
+</div>

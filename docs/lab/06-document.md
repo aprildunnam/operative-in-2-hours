@@ -51,7 +51,13 @@ The model prepares grounded content; bundled Python controls the Word document's
 
 You got hands-on with the **Microsoft Copilot Harness**, built a **multi-agent system**, and extended it with **skills and MCP integration** to work with live data and generate a document.
 
-If you have time, continue with **[Optional: Evaluate and publish →](./07-evaluate-and-publish)**.
+If you have time, try the optional lab.
+
+<div class="lab-actions">
+
+[Optional: Evaluate and publish →](./07-evaluate-and-publish)
+
+</div>
 
 ## Keep learning {#keep-learning}
 
