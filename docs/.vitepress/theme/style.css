@@ -1,0 +1,95 @@
+:root {
+  --espc-navy: #00263e;
+  --espc-deep: #00192b;
+  --espc-cyan: #00b8e7;
+  --espc-ice: #94deef;
+  --espc-green: #4bc600;
+  --espc-white: #ffffff;
+  --vp-c-brand-1: #006f8d;
+  --vp-c-brand-2: #005b75;
+  --vp-c-brand-3: #006f8d;
+  --vp-c-brand-soft: #00b8e71a;
+  --vp-font-family-base: Arial, "Segoe UI", sans-serif;
+  --vp-font-family-mono: Consolas, "Courier New", monospace;
+  --vp-home-hero-name-color: var(--espc-ice);
+  --vp-home-hero-image-background-image: none;
+}
+
+.dark {
+  --vp-c-bg: var(--espc-deep);
+  --vp-c-bg-alt: var(--espc-navy);
+  --vp-c-bg-elv: var(--espc-navy);
+  --vp-c-bg-soft: var(--espc-navy);
+  --vp-c-brand-1: var(--espc-ice);
+  --vp-c-brand-2: var(--espc-cyan);
+  --vp-c-brand-3: #007c9c;
+  --vp-button-brand-text: var(--espc-white);
+}
+
+.VPHero {
+  margin: 0 !important;
+  padding: 72px 32px 128px !important;
+  background: var(--espc-deep) url('/images/espc26-background.jpg') center bottom / cover;
+  color: var(--espc-white);
+}
+
+.VPHero .text,
+.VPHero .tagline {
+  color: var(--espc-white);
+}
+
+.VPHero .VPButton.brand {
+  background: var(--espc-cyan);
+  border-color: var(--espc-cyan);
+  color: var(--espc-deep);
+}
+
+.VPHero .VPButton.alt {
+  background: var(--espc-white);
+  color: var(--espc-navy);
+}
+
+.vp-doc .timebox {
+  padding: 16px 20px;
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
+  border-radius: 10px;
+  margin: 24px 0;
+  font-weight: 600;
+}
+
+.vp-doc .timebox::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: var(--espc-green);
+}
+
+.vp-doc img {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
+}
+
+.vp-doc h2 {
+  scroll-margin-top: 90px;
+}
+
+@media (max-width: 640px) {
+  .VPHero {
+    padding: 48px 24px 96px !important;
+    background-size: auto 100%;
+    background-position: left bottom;
+  }
+}
+
+@media print {
+  .VPNav, .VPSidebar, .VPDocAside, .VPDocFooter {
+    display: none !important;
+  }
+  .VPContent, .VPDoc {
+    padding: 0 !important;
+  }
+}

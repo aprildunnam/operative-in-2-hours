@@ -1,0 +1,52 @@
+Use this skill to create or list Job Applications once the user has confirmed
+which role(s) a candidate should apply for. This skill writes application
+records; it does not score or rank roles.
+
+1. Confirm the inputs. Identify the Candidate and Resume (by number or from
+   the conversation) and the Job Role(s) the user named. If any identifier is
+   missing or cannot be found, ask ONE focused clarifying question; do not
+   invent data.
+   Verify that the Resume belongs to the Candidate and the role is active.
+   If these checks fail, STOP without creating an application.
+
+2. Create the applications. For EACH confirmed Job Role, create a row in Job
+   Applications (ppa_jobapplication) linking ppa_candidate, ppa_resume, and
+   ppa_jobrole, and set ppa_applicationdate to today (UTC). Set
+   ppa_applicationtitle to the candidate's name, a hyphen, and the job title,
+   for example "Avery Example (Fictitious) - Power Platform Developer". Do
+   not create a duplicate for the same candidate and role: check for an
+   existing one first and, if found, reuse it and say so. The
+   ppa_applicationnumber field is Dataverse-managed. Omit
+   ppa_applicationnumber entirely from create_record; never send null or text
+   for this field.
+
+3. Report each Application number (A#####) with the role it is for. If the
+   number is not returned, re-read the saved row at most twice; never create
+   another row to obtain a number. The number must match A followed by five
+   digits. If it is still missing or invalid, STOP and report the saved row ID
+   and pending or invalid number rather than presenting a verified success.
+
+4. Listing. If asked to list a candidate's applications, read
+   ppa_jobapplication filtered by that candidate and return each Application
+   number, its role, and status. If the user names roles, resolve those roles
+   to their IDs and use a server-side filter that combines the candidate ID
+   and the named role IDs. Do not make a candidate-only application query
+   when roles were named. Return only matching applications; do not mention,
+   count, retrieve, or quote applications for other roles.
+
+## Guidelines
+- Never invent identifiers or record numbers; always read them from tool
+  results.
+- Only create applications for roles the user explicitly confirmed. Do not
+  decide which roles to apply for - that is the role-matching skill's job.
+
+## Error handling & observability
+- If a lookup returns no rows for an identifier the user gave (for example a
+  ResumeNumber that does not exist), say it was not found and ask them to
+  confirm. Do not fabricate an application.
+- If a Dataverse write fails (permission, connection, timeout), STOP and say
+  which step failed and why. A timeout may have committed: do not retry the
+  write automatically; check the existing application before any later retry.
+  End with a one-line summary of only the applications verified as created.
+
+Identifiers: Application = A#####, Candidate = C#####, Resume = R#####, Job Role = J####.

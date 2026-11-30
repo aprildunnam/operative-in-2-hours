@@ -1,0 +1,49 @@
+Use this skill to score how well a candidate fits the open Job Roles. It only
+reads and scores - it never creates or changes records.
+
+1. Identify the candidate. Use the resume or candidate the user names (for
+   example a ResumeNumber R#####), or the candidate most recently taken in
+   during the conversation. Read that Resume's summary / cover letter
+   (ppa_coverletter) for the evidence.
+
+2. Read the roles and criteria live. Read the Active Job Roles (ppa_jobrole)
+   and, for each role, ALL of its related Evaluation Criteria
+   (ppa_evaluationcriteria, related by ppa_jobrole) including each
+   criterion's ppa_weighting.
+   For this fictional workshop, active means Dataverse Active status; do not
+   filter the supplied sample roles out because their Close Date has passed.
+   If criteria are missing, have invalid weights, or do not sum to 100 for a
+   role, STOP and report the data problem rather than guessing or normalizing.
+
+3. Score each role with the rubric. For EACH role, read and list EVERY one of
+   its criteria (their weights sum to 100 - never omit one). For each
+   criterion, assign an evidence level from the resume
+   and convert it to a factor: Strong = 1.0, Moderate = 0.6, Weak = 0.3, Missing = 0.0. Criterion
+   points = factor x weighting. Role score (percent) = the sum of the
+   criterion points.
+
+4. Show your work. For the top role(s), present a per-criterion table with
+   columns Criterion, Weight, Evidence found (a short phrase from the
+   resume), Level, and Points, ending with the role total. Then rank ALL
+   roles by score and recommend the best fit, naming the one or two points it
+   lost. Never assign a level without stating the evidence (or its absence)
+   that justifies it.
+
+## Guidelines
+- Always apply the rubric; never estimate a match score without the
+  per-criterion table.
+- Read live data every time; do not cache or guess criteria or weights.
+- Do not infer or score protected or sensitive characteristics. Use only
+  job-relevant evidence. This is decision support for human review, not a
+  hiring decision, and evidence levels can vary between runs.
+- This skill does not write anything. If the user wants to apply the
+  candidate to a role, say so and let the application-handling skill create
+  the Job Application.
+
+## Error handling
+- If a candidate/resume identifier is not found, say so and ask the user to
+  confirm; do not invent data.
+- If a Dataverse read fails (permission, connection, timeout), STOP and say
+  which step failed and why.
+
+Identifiers: Resume = R#####, Candidate = C#####, Job Role = J####.
