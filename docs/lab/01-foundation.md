@@ -13,17 +13,19 @@ Use your Dataverse developer environment.
 
 ## Import and publish {#import-and-publish}
 
-1. Open [Copilot Studio](https://copilotstudio.preview.microsoft.com). Expand the navigation and select your workshop environment in the bottom-left picker. Confirm the **Agent** and **Workflow** cards; some rollout versions still label the harness **GitHub Copilot**.
+1. Open a new tab and go to [Power Apps](https://make.powerapps.com).
 
-    ![Agent Academy: home cards and environment picker](../public/images/m01-1-1-1-course-environment-home.png)
+1. Select **Get started** if you see the **Welcome to Power Apps** screen.
 
-1. From the left navigation, select **More**.
+    ![Power Apps welcome screen with Get started](../public/images/foundation-power-apps-get-started.png)
 
-    ![Agent Academy: More highlighted](../public/images/m01-1-1-2-solutions-nav.png)
+1. Select the **Environment** picker in the **upper right-hand corner** and switch to **your Dataverse developer environment**. The screenshot shows **Dev One** as an example.
 
-1. Under **Explore**, select **Solutions**. It opens in another tab.
+    ![Power Apps environment picker; choose your Dataverse developer environment](../public/images/foundation-power-apps-environment.png)
 
-    ![Agent Academy: Solutions in the Explore menu](../public/images/m01-1-1-3-solutions-open.png)
+1. Select the **Solutions** tab in the **left navigation**.
+
+    ![Solutions in the Power Apps left navigation](../public/images/foundation-power-apps-solutions.png)
 
 1. Download [Operative_3_0_0_0.zip](/downloads/Operative_3_0_0_0.zip), keep it zipped, and select **Import solution**.
 
