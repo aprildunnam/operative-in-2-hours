@@ -1,6 +1,6 @@
 # 5. Intake, match, and apply
 
-<div class="timebox">20 minutes · Lab clock 60–80 · Source Module 05</div>
+<div class="timebox">20 minutes</div>
 
 Process Avery's resume, compare it with the live role criteria, and create a confirmed application.
 

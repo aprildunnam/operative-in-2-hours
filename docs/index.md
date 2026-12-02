@@ -27,20 +27,20 @@ The sample data is fictional. A fit score supports human review; it is not a hir
 
 ## Workshop chapters
 
-| Chapter | Source module |
-| --- | --- |
-| [1. Import the foundation](./lab/01-foundation) | 1 |
-| [2. Create the Hiring Agent](./lab/02-agent) | 1 |
-| [3. Skills and live data](./lab/03-skills-and-data) | 2 |
-| [4. Connect the Interview Agent](./lab/04-connected-agent) | 3 |
-| [5. Intake, match, and apply](./lab/04-pipeline) | 5 |
+| Chapter |
+| --- |
+| [1. Import the foundation](./lab/01-foundation) |
+| [2. Create the Hiring Agent](./lab/02-agent) |
+| [3. Skills and live data](./lab/03-skills-and-data) |
+| [4. Connect the Interview Agent](./lab/04-connected-agent) |
+| [5. Intake, match, and apply](./lab/04-pipeline) |
 
 ### Optional labs
 
-| Lab | Source module |
-| --- | --- |
-| [6. Generate the document](./lab/06-document) | 6 |
-| [Evaluate and publish](./lab/07-evaluate-and-publish) | 11 |
+| Lab |
+| --- |
+| [6. Generate the document](./lab/06-document) |
+| [Evaluate and publish](./lab/07-evaluate-and-publish) |
 
 ## Built on Agent Academy
 

@@ -1,6 +1,6 @@
 # Channels and monitoring reference
 
-<div class="timebox">Optional course continuation · Source Module 11</div>
+<div class="timebox">Optional course continuation</div>
 
 Use [Publish to a channel](#publish-to-a-channel) to install your agent in Teams or Microsoft 365 Copilot and then inspect its published sessions. Sharing with another person is optional; you can install it for yourself. Monitor activity can take up to 30 minutes to appear.
 

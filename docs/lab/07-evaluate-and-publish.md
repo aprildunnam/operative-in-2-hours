@@ -3,7 +3,7 @@ next: false
 ---
 # Optional: Evaluate and publish
 
-<div class="timebox">Optional · 15 minutes · Source Module 11</div>
+<div class="timebox">Optional · 15 minutes</div>
 
 Continue here if you have time or return after the workshop. Create a reusable evaluation set, check that the agent follows its rules and reads live data, then publish your release. You can start after Chapter 5; optional Lab 6 is not required.
 
