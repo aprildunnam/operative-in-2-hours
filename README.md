@@ -45,9 +45,11 @@ VitePress uses `/operative-in-2-hours/` as its base path. GitHub Actions builds 
 
 ## Supporting material
 
+[Download the ESPC26 workshop slides (PowerPoint)](docs/public/downloads/espc26-harness-lab-deck-v2.pptx)
+
 [Troubleshooting](docs/troubleshooting.md) · [Continue with Agent Academy](docs/extensions.md)
 
-ESPC styling follows the supplied speaker template. The deck is not modified or republished. Microsoft-derived materials retain the [MIT license](LICENSE); event branding is excluded.
+ESPC styling follows the supplied speaker template. The workshop deck is provided unchanged. Microsoft-derived materials retain the [MIT license](LICENSE); event branding is excluded.
 
 Source materials are pinned to [Agent Academy revision 0726a031](https://github.com/microsoft/agent-academy/tree/0726a031369829ebc22938207cc04bab7819c6d8). ESPC names, logos, and supplied event artwork remain the property of their respective owners; the background is included only for this ESPC workshop context. This workshop does not claim ESPC or Microsoft endorsement.
 

@@ -8,6 +8,9 @@ hero:
     - theme: brand
       text: Start the lab
       link: /lab/01-foundation
+    - theme: alt
+      text: Download slides (PowerPoint)
+      link: /downloads/espc26-harness-lab-deck-v2.pptx
 features:
   - title: Build a multi-agent system
     details: Create an orchestrator and a connected specialist. See how the harness delegates work between them.

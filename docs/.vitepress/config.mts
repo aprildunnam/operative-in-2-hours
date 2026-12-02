@@ -12,6 +12,7 @@ export default defineConfig({
     search: { provider: 'local' },
     nav: [
       { text: 'Start lab', link: '/lab/01-foundation' },
+      { text: 'Slides', link: '/downloads/espc26-harness-lab-deck-v2.pptx' },
       { text: 'Full course ↗', link: 'https://aka.ms/agent-academy/operative-nextgen' }
     ],
     sidebar: [
