@@ -134,4 +134,4 @@ If a case shows **Fail**, compare the agent's response with the expected answer 
 > [!NOTE]
 > Re-run the complete evaluation set after every agent change to check that the change has not introduced a regression.
 
-**[Back to optional exercises →](../extensions#illustrated-references)**
+**[Continue with Agent Academy →](../extensions)**

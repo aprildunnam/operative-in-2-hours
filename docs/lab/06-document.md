@@ -1,11 +1,11 @@
 ---
 next: false
 ---
-# 6. Generate the interview-prep document
+# 6. Optional: Generate the interview-prep document
 
-<div class="timebox">10 minutes · Lab clock 80–90 · Source Module 06</div>
+<div class="timebox">Optional · 10 minutes · Source Module 06</div>
 
-Install Agent Academy's **interview-prep document skill** and use it to create a Word document from your saved application.
+The core workshop is complete after Chapter 5. Continue here if you have time or return after the workshop. Install Agent Academy's **interview-prep document skill** and use it to create a Word document from your saved application.
 
 The model prepares grounded content; bundled Python controls the Word document's layout. No local Python installation is needed.
 
@@ -23,7 +23,7 @@ The model prepares grounded content; bundled Python controls the Word document's
 
     ![Agent Academy: four installed skills](../public/images/m06-6-2-3-document-skill-added.png)
 
-1. Append the following to the Hiring Agent's existing **Instructions**, then **Save**. Preserve the earlier intake/confirmation rules and the connected specialist's description.
+1. Append the following to the Hiring Agent's existing **Instructions** ([download text](/downloads/document-routing.txt)), then **Save**. Preserve the earlier intake/confirmation rules and the connected specialist's description.
 
     <<< @/public/downloads/document-routing.txt
 
@@ -47,11 +47,13 @@ The model prepares grounded content; bundled Python controls the Word document's
 
 **Checkpoint:** a real, downloadable Word document for your **A#####**. If the skill or `python-docx` is unavailable, report the failure; do not substitute a generic chat answer or try a network package install.
 
-## Workshop complete {#workshop-complete}
+For optional code-learning examples, download the [reference input JSON](/downloads/interview_input.sample.json) and <a href="/operative-in-2-hours/downloads/interview_prep.sample.docx" download>reference Word document</a>. These examples are not your actual application data or proof of your generated result.
+
+## Optional lab complete {#workshop-complete}
 
 You got hands-on with the **Microsoft Copilot Harness**, built a **multi-agent system**, and extended it with **skills and MCP integration** to work with live data and generate a document.
 
-If you have time, try the optional lab.
+If you have time, try the optional evaluation and publishing lab.
 
 <div class="lab-actions">
 
@@ -61,5 +63,6 @@ If you have time, try the optional lab.
 
 ## Keep learning {#keep-learning}
 
+- [Complete the full Operative NextGen course](https://aka.ms/agent-academy/operative-nextgen)
 - [Explore more on Agent Academy](https://aka.ms/agent-academy)
 - [Learn more with April](https://learnwithapril.com)

@@ -5,7 +5,7 @@ next: false
 
 <div class="timebox">Optional · 15 minutes · Source Module 11</div>
 
-Continue here if you have time or return after the workshop. Create a reusable evaluation set, check that the agent follows its rules and reads live data, then publish your release.
+Continue here if you have time or return after the workshop. Create a reusable evaluation set, check that the agent follows its rules and reads live data, then publish your release. You can start after Chapter 5; optional Lab 6 is not required.
 
 ## Identify the release {#identify-the-release}
 
@@ -18,12 +18,14 @@ Continue here if you have time or return after the workshop. Create a reusable e
     ```text
     Welcome to the Hiring Agent - version 1.0.0. I can intake a fictional
     resume, explain role matches, create applications for roles you confirm,
-    prepare interviewers, and generate an interview-prep Word document.
+    and prepare interviewers.
     ```
+
+    If you completed optional Lab 6, also mention that the agent can generate an interview-prep Word document.
 
     ![Agent Academy: versioned greeting and suggested prompt; use the workshop wording above](../public/images/m11-11-3-2-greeting-prompts.png)
 
-1. Close **Settings**. Append the following to the Hiring Agent's existing **Instructions**, then **Save**. Preserve all earlier instructions, including the document-routing rules.
+1. Close **Settings**. Append the following to the Hiring Agent's existing **Instructions** ([download text](/downloads/release-instructions.txt)), then **Save**. Preserve all earlier instructions, including the document-routing rules if you completed optional Lab 6.
 
     <<< @/public/downloads/release-instructions.txt
 
@@ -113,7 +115,7 @@ You got hands-on with the **Microsoft Copilot Harness**: built a **multi-agent s
 
 The hiring scenario is one example. Take the same orchestrator, specialist, skill, tool, and evaluation patterns into your own scenarios.
 
-Continue with [Agent Academy and optional exercises](../extensions) or follow the [cleanup guidance](./05-verify#cleanup) if you are finished with the environment.
+[Continue with Agent Academy](../extensions) or follow the [cleanup guidance](../troubleshooting#cleanup) if you are finished with the environment.
 
 ## Keep learning {#keep-learning}
 

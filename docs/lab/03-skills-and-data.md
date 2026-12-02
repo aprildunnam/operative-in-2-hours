@@ -4,6 +4,8 @@
 
 Instructions define the agent's boundaries. A skill supplies a procedure; a tool supplies the actual capability. Add the intake skill and its live data connection.
 
+The downloadable `.txt` files contain text to paste into fields, not uploadable skill bundles. For the three text skills in this workshop, use **Create from blank**; do not upload a `.txt` as `SKILL.md`.
+
 ## Add resume-intake {#create-resume-intake}
 
 1. On **Hiring Agent → Build**, beside **Skills**, select **Add skill**.
@@ -28,7 +30,7 @@ Instructions define the agent's boundaries. A skill supplies a procedure; a tool
 
     ![Agent Academy: Description field; use the workshop description above](../public/images/m02-2-1-4-resume-intake-description.png)
 
-1. Copy and paste the following as the **Instructions**,
+1. Copy and paste the following as the **Instructions** ([download text](/downloads/resume-intake.txt)):
 
     <<< @/public/downloads/resume-intake.txt
 

@@ -14,7 +14,7 @@ Build a separate interview-preparation specialist, publish it, and connect it to
 
     ![Agent Academy: Interview Agent name](../public/images/m03-3-1-2-interview-agent-named.png)
 
-1. Copy and paste the following as the **Instructions**,
+1. Copy and paste the following as the **Instructions** ([download text](/downloads/interview-instructions.txt)):
 
     <<< @/public/downloads/interview-instructions.txt
 
@@ -86,7 +86,7 @@ The source experience uses **Maker** for the specialist because delegated agents
 
     ![Agent Academy: published specialist in the picker](../public/images/m03-3-3-3-build-23-add-connected.png)
 
-1. Copy and paste the following as the connection's **Description**,
+1. Copy and paste the following as the connection's **Description** ([download text](/downloads/delegation-description.txt)):
 
     <<< @/public/downloads/delegation-description.txt
 

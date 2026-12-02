@@ -9,11 +9,11 @@ next:
 
 Import the solution and load the sample roles and evaluation criteria into Hiring Hub.
 
-Use your assigned **non-production Dataverse environment**.
+Use your Dataverse developer environment.
 
 ## Import and publish {#import-and-publish}
 
-1. Open [Copilot Studio new experience](https://copilotstudio.preview.microsoft.com). Expand the navigation and select your workshop environment in the bottom-left picker. Confirm the **Agent** and **Workflow** cards; some rollout versions still label the harness **GitHub Copilot**.
+1. Open [Copilot Studio](https://copilotstudio.preview.microsoft.com). Expand the navigation and select your workshop environment in the bottom-left picker. Confirm the **Agent** and **Workflow** cards; some rollout versions still label the harness **GitHub Copilot**.
 
     ![Agent Academy: home cards and environment picker](../public/images/m01-1-1-1-course-environment-home.png)
 
@@ -49,7 +49,9 @@ Use your assigned **non-production Dataverse environment**.
 
     ![Agent Academy: Publish all customizations](../public/images/m01-1-1-9-customizations-published.png)
 
-Download both CSVs and Avery's resume from the [field kit](../downloads) while the solution imports. If the import is still running or has failed at lab minute **12**, ask the facilitator; do not start a duplicate import.
+Download [job-roles.csv](/downloads/job-roles.csv), [evaluation-criteria.csv](/downloads/evaluation-criteria.csv), and [Avery's fictional resume](/downloads/AVERY%20EXAMPLE%20(FICTITIOUS).pdf) while the solution imports. If the import is still running or has failed at lab minute **12**, ask the facilitator; do not start a duplicate import.
+
+The CSVs are unmodified; their role close dates may be in the past. This workshop uses **Active** status, not close date, to select sample roles. Never change business data silently to make a demonstration work. Microsoft assets are pinned to [Agent Academy revision 0726a031](https://github.com/microsoft/agent-academy/tree/0726a031369829ebc22938207cc04bab7819c6d8).
 
 ## Load the sample data {#load-sample-data}
 
