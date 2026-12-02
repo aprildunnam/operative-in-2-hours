@@ -37,9 +37,7 @@ export default defineConfig({
       {
         text: 'Resources',
         items: [
-          { text: 'Troubleshooting', link: '/troubleshooting' },
-          { text: 'Facilitator guide', link: '/facilitator' },
-          { text: 'Credits & provenance', link: '/credits' }
+          { text: 'Troubleshooting', link: '/troubleshooting' }
         ]
       }
     ],

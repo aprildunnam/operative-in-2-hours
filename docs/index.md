@@ -46,7 +46,7 @@ The sample data is fictional. A fit score supports human review; it is not a hir
 
 Adapted from **[Microsoft Agent Academy Operative NextGen](https://microsoft.github.io/agent-academy/operative-nextgen/), Modules 1, 2, 3, and 5**, with **Modules 6 and 11** as optional labs. Agent Academy supplies the scenario, solution, sample data, skill procedures, and original step images.
 
-This workshop covers selected modules. **Complete the full Operative NextGen course at [aka.ms/agent-academy/operative-nextgen](https://aka.ms/agent-academy/operative-nextgen)** for more skill authoring, evaluations, safety, automation, and monitoring. Follow the full course requirements to earn the Operative badge; this workshop alone does not award it. [Credits and source details](./credits).
+This workshop covers selected modules. **Complete the full Operative NextGen course at [aka.ms/agent-academy/operative-nextgen](https://aka.ms/agent-academy/operative-nextgen)** for more skill authoring, evaluations, safety, automation, and monitoring. Follow the full course requirements to earn the Operative badge; this workshop alone does not award it.
 
 <div class="lab-actions">
 

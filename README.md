@@ -45,9 +45,11 @@ VitePress uses `/operative-in-2-hours/` as its base path. GitHub Actions builds 
 
 ## Supporting material
 
-[Troubleshooting](docs/troubleshooting.md) · [Optional practice](docs/extensions.md) · [Facilitator guide](docs/facilitator.md) · [Credits and source revision](docs/credits.md)
+[Troubleshooting](docs/troubleshooting.md) · [Optional practice](docs/extensions.md)
 
 ESPC styling follows the supplied speaker template. The deck is not modified or republished. Microsoft-derived materials retain the [MIT license](LICENSE); event branding is excluded.
+
+Source materials are pinned to [Agent Academy revision 0726a031](https://github.com/microsoft/agent-academy/tree/0726a031369829ebc22938207cc04bab7819c6d8). ESPC names, logos, and supplied event artwork remain the property of their respective owners; the background is included only for this ESPC workshop context. This workshop does not claim ESPC or Microsoft endorsement.
 
 ## Keep learning
 
