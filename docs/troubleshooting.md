@@ -6,7 +6,7 @@ Start with the **environment picker**. Copilot Studio, Solutions, the connection
 | --- | --- |
 | No Agent/Workflow cards or no Skills section | Confirm you are at `copilotstudio.preview.microsoft.com` with the Microsoft Copilot harness. Some screens still say GitHub Copilot harness. Classic topics are not a substitute. Ask the facilitator if access has not rolled out. |
 | Claude Opus 5.5 is missing | Ask the facilitator to resolve model availability. Do not claim a different model will behave identically; rehearse that choice separately. |
-| Solution import is slow | Inspect the import job status. Wait for success; do not start a duplicate import. At lab minute 15, notify the facilitator. |
+| Solution import is slow | Inspect the import job status. Wait for success; do not start a duplicate import. If it is taking longer than expected, notify the facilitator. |
 | Solution import fails | Open the import error details/log. Check Dataverse exists, your security role, and any reported dependencies. Ask an administrator to resolve the actual error; do not strip dependencies or change tenant settings blindly. |
 | Hiring Hub will not open | Confirm customizations were published and you have app access plus table privileges. Check the same environment and sign-in identity. |
 | Zero or fewer than five roles | Check the CSV import job and field mappings in Hiring Hub. Import completion is asynchronous. Do not re-import before checking whether rows already exist. |

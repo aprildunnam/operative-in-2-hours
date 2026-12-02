@@ -1,6 +1,6 @@
 # 4. Connect the Interview Agent
 
-<div class="timebox">15 minutes · Lab clock 45–60 · Source Module 03</div>
+<div class="timebox">15 minutes</div>
 
 Build a separate interview-preparation specialist, publish it, and connect it to the Hiring Agent.
 

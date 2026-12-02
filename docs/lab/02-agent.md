@@ -1,6 +1,6 @@
 # 2. Create the Hiring Agent
 
-<div class="timebox">8 minutes · Lab clock 25–33 · Source Module 01</div>
+<div class="timebox">8 minutes</div>
 
 Create the Hiring Agent to coordinate resume intake, role matching, applications, and interview preparation.
 

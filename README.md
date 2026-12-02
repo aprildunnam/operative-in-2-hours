@@ -10,20 +10,20 @@ In this ESPC26 workshop, create an orchestrator and a connected specialist, comb
 
 ## Workshop chapters
 
-| Chapter | Source module |
-| --- | --- |
-| [1. Import the foundation](docs/lab/01-foundation.md) | 1 |
-| [2. Create the Hiring Agent](docs/lab/02-agent.md) | 1 |
-| [3. Skills and live data](docs/lab/03-skills-and-data.md) | 2 |
-| [4. Connect the Interview Agent](docs/lab/04-connected-agent.md) | 3 |
-| [5. Intake, match, and apply](docs/lab/04-pipeline.md) | 5 |
+| Chapter |
+| --- |
+| [1. Import the foundation](docs/lab/01-foundation.md) |
+| [2. Create the Hiring Agent](docs/lab/02-agent.md) |
+| [3. Skills and live data](docs/lab/03-skills-and-data.md) |
+| [4. Connect the Interview Agent](docs/lab/04-connected-agent.md) |
+| [5. Intake, match, and apply](docs/lab/04-pipeline.md) |
 
 ### Optional labs
 
-| Lab | Source module |
-| --- | --- |
-| [6. Generate the document](docs/lab/06-document.md) | 6 |
-| [Evaluate and publish](docs/lab/07-evaluate-and-publish.md) | 11 |
+| Lab |
+| --- |
+| [6. Generate the document](docs/lab/06-document.md) |
+| [Evaluate and publish](docs/lab/07-evaluate-and-publish.md) |
 
 Each numbered workshop step includes an original source screenshot. Downloads and instruction text are provided directly in the relevant labs.
 

@@ -1,6 +1,6 @@
 # 3. Skills and live data
 
-<div class="timebox">12 minutes · Lab clock 33–45 · Source Module 02</div>
+<div class="timebox">12 minutes</div>
 
 Instructions define the agent's boundaries. A skill supplies a procedure; a tool supplies the actual capability. Add the intake skill and its live data connection.
 

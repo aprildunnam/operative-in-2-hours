@@ -3,7 +3,7 @@ next: false
 ---
 # 6. Optional: Generate the interview-prep document
 
-<div class="timebox">Optional · 10 minutes · Source Module 06</div>
+<div class="timebox">Optional · 10 minutes</div>
 
 The core workshop is complete after Chapter 5. Continue here if you have time or return after the workshop. Install Agent Academy's **interview-prep document skill** and use it to create a Word document from your saved application.
 
