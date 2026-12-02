@@ -8,7 +8,7 @@ Original screenshots show the source course's wording. **Paste the workshop text
 
 ## Create and save {#create-and-save}
 
-1. Return to [Copilot Studio new experience](https://copilotstudio.preview.microsoft.com) and confirm the same workshop environment.
+1. Return to [Copilot Studio](https://copilotstudio.preview.microsoft.com) and confirm the same workshop environment.
 
     ![Agent Academy: Copilot Studio home in the course environment](../public/images/m01-1-3-1-hiring-agent-home.png)
 

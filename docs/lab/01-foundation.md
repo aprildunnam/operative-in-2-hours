@@ -13,7 +13,7 @@ Use your Dataverse developer environment.
 
 ## Import and publish {#import-and-publish}
 
-1. Open [Copilot Studio new experience](https://copilotstudio.preview.microsoft.com). Expand the navigation and select your workshop environment in the bottom-left picker. Confirm the **Agent** and **Workflow** cards; some rollout versions still label the harness **GitHub Copilot**.
+1. Open [Copilot Studio](https://copilotstudio.preview.microsoft.com). Expand the navigation and select your workshop environment in the bottom-left picker. Confirm the **Agent** and **Workflow** cards; some rollout versions still label the harness **GitHub Copilot**.
 
     ![Agent Academy: home cards and environment picker](../public/images/m01-1-1-1-course-environment-home.png)
 
