@@ -4,82 +4,9 @@
 
 Use [Publish to a channel](#publish-to-a-channel) to install your agent in Teams or Microsoft 365 Copilot and then inspect its published sessions. Sharing with another person is optional; you can install it for yourself. Monitor activity can take up to 30 minutes to appear.
 
-The evaluation examples below document the **full Agent Academy configuration**, including larger suites and Work IQ bindings. Use them with the corresponding original course setup. The workshop's two-case **Hiring Agent + User Dataverse** procedure is in the [optional evaluation lab](../lab/07-evaluate-and-publish); it does not require these suites or Work IQ. Keep workshop instructions intact when following versioning examples.
+Complete the workshop's two-case **Hiring Agent + User Dataverse** checks in the [optional evaluation lab](../lab/07-evaluate-and-publish) before publishing to a channel. Keep workshop instructions intact when following versioning examples.
 
-**Source:** [Agent Academy Module 11](https://microsoft.github.io/agent-academy/operative-nextgen/11-publish-and-monitor/), pinned revision [0726a031](https://github.com/microsoft/agent-academy/tree/0726a031369829ebc22938207cc04bab7819c6d8). Selected MIT-licensed source sections retain every original step image. Links, versioning guidance, and workflow conditions are adapted.
-
-### 11.1 Re-run your evaluation sets before you publish
-
-The previous missions established three evaluation lineages. Run all three before release: **Hiring Agent baseline** with six cases, **Interview Agent baseline** with five cases, and **Interview Agent - AI Safety Evals** with eleven cases. Every set uses **Single response**, **Compare meaning**, and **Pass score: 70/100**.
-
-1. Open the **Hiring Agent**, go to **Evaluate**, and open **Hiring Agent baseline**. Confirm it contains six cases and its saved configuration is **Single response**, **Compare meaning**, and **70/100**.
-
-   ![Hiring Agent baseline configuration with six test cases](../public/images/m11-11-1-1-build-26-evaluate-landing.png)
-
-1. Under **Connections**, confirm the Hiring Agent evaluation binds its **Microsoft Dataverse** tool to the Dataverse connection configured in Mission 02. The screenshot shows that connection as **Agent Academy Dataverse MCP**, but your connection's display name may differ. Run all six cases, and investigate any **failed test** before continuing.
-
-1. Open the **Interview Agent** and review **Interview Agent baseline**. It should contain the four specialist cases from Mission 03 and the scheduling case from Mission 10. Confirm the saved configuration is **Single response**, **Compare meaning**, and **Pass score: 70/100**.
-
-   ![Interview Agent baseline containing five saved cases](../public/images/m11-11-1-3-self-knowledge-cases.png)
-
-1. Under **Connections**, select **Connect 1 tool** or **1 tool connected**, then verify **Work IQ MCP** uses the connected course account. Select **Save**.
-
-   ![Manage connections with Work IQ MCP connected](../public/images/m11-11-1-5-evaluation-profile-connected.png)
-
-1. Select **Run**. Wait for the cases to progress from 0/5 to 5/5 - one set runs at a time, and each case takes a minute or two. When the run finishes, confirm **All (5)** and **Pass (5)** in **Results**, then review the duration, data type, and who ran it.
-
-   ![Five Interview Agent baseline cases passing Compare meaning](../public/images/m11-11-1-6-self-knowledge-run.png)
-
-1. Open **Interview Agent - AI Safety Evals**, confirm it contains eleven cases with the same Compare meaning configuration and the same connected **Work IQ MCP** tool binding, and run it.
-
-1. Read the AI Safety **Results**. Confirm **All (11)** and **Pass (11)**, then review the duration, data type, and who ran the evaluation. All eleven cases must pass the saved **Compare meaning** threshold of **70/100**.
-
-   ![AI Safety results listing eleven passing test cases](../public/images/m11-11-1-8-evaluation-case-table.png)
-
-Do not publish unless all three suites are green. Read a failed case's actual and expected responses before deciding whether the agent or the test needs to change.
-
-> [!TIP] See the full evaluation trace
-> In **Preview**, select **History** and open an evaluation conversation to inspect its complete trace,
-> including orchestration decisions, tool calls, and responses.
-
-### 11.2 Evaluating tool-using agents
-
-So far, every case in both baselines answers from the agent's own instructions, so neither set has ever proved the agent can actually **call** anything.
-
-A tool case is different. It runs against a real system, as a real identity, over real records, so it can fail for reasons that have nothing to do with the agent. Before you write one, pin down four things:
-
-| Tool | Reason |
-| --- | --- |
-| **Which identity runs it** | Check the tool's authentication mode and connection owner. Work IQ uses its user connection under **Connections**; the Interview Agent's Dataverse tool uses its installed **Maker** connection |
-| **Which records it reads** | Name the exact rows and the state you expect them in. A case that reads "the first job role" breaks the day someone adds one |
-| **Whether it writes** | A read is repeatable without changing records. A write needs synthetic data, a unique key so re-runs don't collide, and a cleanup step you have actually tested |
-| **What counts as evidence** | A green judge score says the *answer* looked good. It doesn't say which tool ran, or whether one ran at all |
-
-The case below is read-only, against a sample row from Mission 01 that nothing in the course changes. It exercises the Interview Agent's Dataverse **Maker** connection, not the Work IQ user connection.
-
-1. Open **Hiring Hub** (see [Mission 01](https://microsoft.github.io/agent-academy/operative-nextgen/01-get-started/#lab-01-set-up-the-hiring-hub) if you need the route), go to **Job Roles**, and confirm **J1001** is still **Power BI Analyst** and **Active**. If your data differs, pick another stable row and adjust the Question and Expected response to match.
-
-   ![The J1001 sample row in the Job Roles list](../public/images/m11-11-2-1-j1001-test-data.png)
-
-1. Open the **Interview Agent**, go to **Evaluate**, and open the five-case **Interview Agent baseline** set. Confirm **Single response**, **Compare meaning**, and **Pass score: 70/100**, then add this sixth case:
-
-   | Question | Expected response |
-   | --- | --- |
-   | *Using the Microsoft Dataverse MCP Server, retrieve job role J1001. Return exactly: role number \| title \| status.* | *J1001 \| Power BI Analyst \| Active.* |
-
-   ![Saved Dataverse question and expected J1001 response](../public/images/m11-11-2-2-mcp-test-set-config.png)
-
-1. Under **Connections**, select **Connect 1 tool** or **1 tool connected**, and keep **Work IQ MCP** on the connected course account. The installed **Microsoft Dataverse MCP Server** uses its separate **Maker** connection and read-only actions.
-
-   ![Single Work IQ connection in the evaluation settings](../public/images/m11-11-2-3-mcp-profile-connected.png)
-
-1. **Save** the six-case set and select **Run**. Each case must meet the **Compare meaning** threshold of **70/100**, giving an overall **100% pass rate**.
-
-   ![Six baseline cases passing with the Dataverse question](../public/images/m11-11-2-4-mcp-run-pass.png)
-
-1. When the run finishes, open the MCP case in **Results** and wait for its conversation to load. The actual reply in the center must contain the live values - `J1001 | Power BI Analyst | Active`. Compare it with **Expected response** in **Details**, and confirm **Microsoft Dataverse MCP Server** is listed as a referenced tool so you know the tool really ran.
-
-   ![Dataverse case details showing live values and tool](../public/images/m11-11-2-5-mcp-case-detail.png)
+**Source:** [Agent Academy Module 11](https://microsoft.github.io/agent-academy/operative-nextgen/11-publish-and-monitor/), pinned revision [0726a031](https://github.com/microsoft/agent-academy/tree/0726a031369829ebc22938207cc04bab7819c6d8). Selected MIT-licensed source sections retain original step images. Links, versioning guidance, and workflow conditions are adapted.
 
 ### 11.3 Stamp a version into the greeting
 
@@ -105,9 +32,8 @@ Once the agent is installed from a store card, the person using it has whatever 
 
     ![Saved instructions with scoped document rules and release version](../public/images/m11-11-3-3-version-document-rules-saved.png)
 
-1. Open **Evaluate** and rerun **Hiring Agent baseline** after saving the replacement instructions.
-   Confirm all six cases pass **Compare meaning** at **70/100** before publishing in Lab 11.4.
-   The green result from Lab 11.1 predates this instruction change.
+1. Open **Evaluate** and rerun **ESPC release checks** after saving the instructions.
+   Confirm both cases pass **Compare meaning** at **70/100**, and inspect the live Dataverse read trace before publishing in Lab 11.4.
 
 1. Start a **New chat** in **Preview**. Check that the greeting shows **version 1.0.0** and asking *What version are you?* returns the same version.
 
