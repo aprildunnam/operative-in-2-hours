@@ -97,6 +97,8 @@ You got hands-on with the **Microsoft Copilot Harness**, built a **multi-agent s
 
 If you have time, try either optional lab now or return after the workshop. Document generation is not required for evaluation and publishing.
 
+To finish the whole course beyond this workshop, continue at [aka.ms/agent-academy/operative-nextgen](https://aka.ms/agent-academy/operative-nextgen).
+
 <div class="lab-actions">
 
 [Optional: Generate the interview-prep document →](./06-document)

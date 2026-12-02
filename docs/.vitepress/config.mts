@@ -12,7 +12,7 @@ export default defineConfig({
     search: { provider: 'local' },
     nav: [
       { text: 'Start lab', link: '/lab/01-foundation' },
-      { text: 'Agent Academy ↗', link: 'https://microsoft.github.io/agent-academy/operative-nextgen/' }
+      { text: 'Full course ↗', link: 'https://aka.ms/agent-academy/operative-nextgen' }
     ],
     sidebar: [
       {

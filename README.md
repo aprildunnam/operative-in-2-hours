@@ -4,9 +4,9 @@
 
 **Get hands-on with the Microsoft Copilot Harness in Copilot Studio and experience its power by building a multi-agent system with skills and MCP integration, with optional evaluations and publishing.**
 
-This ESPC26 workshop uses a fictional hiring scenario to explore those building blocks. Create an orchestrator and a connected specialist, combine reusable skills with live Dataverse MCP tools, and create a confirmed application. Try the optional document-generation and evaluation and publishing labs if you have time. The goal is practical experience with the harness and patterns you can apply to your own scenarios.
+In this ESPC26 workshop, create an orchestrator and a connected specialist, combine reusable skills with live Dataverse MCP tools, and create a confirmed application. Try the optional document-generation and evaluation and publishing labs if you have time. The goal is practical experience with the harness and patterns you can apply to your own scenarios.
 
-**Adapted from [Microsoft Agent Academy Operative NextGen](https://microsoft.github.io/agent-academy/operative-nextgen/), Modules 1, 2, 3, and 5, with optional Modules 6 and 11.** Continue the original course for its full curriculum and badge.
+**Adapted from [Microsoft Agent Academy Operative NextGen](https://microsoft.github.io/agent-academy/operative-nextgen/), Modules 1, 2, 3, and 5, with optional Modules 6 and 11.** This workshop covers selected modules. **Complete the full course at [aka.ms/agent-academy/operative-nextgen](https://aka.ms/agent-academy/operative-nextgen)** and follow its requirements to earn the Operative badge.
 
 ## Workshop chapters
 
@@ -51,5 +51,6 @@ ESPC styling follows the supplied speaker template. The deck is not modified or 
 
 ## Keep learning
 
+- [Complete the full Operative NextGen course](https://aka.ms/agent-academy/operative-nextgen)
 - [Explore more on Agent Academy](https://aka.ms/agent-academy)
 - [Learn more with April](https://learnwithapril.com)

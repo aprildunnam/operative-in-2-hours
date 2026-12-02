@@ -63,5 +63,6 @@ If you have time, try the optional evaluation and publishing lab.
 
 ## Keep learning {#keep-learning}
 
+- [Complete the full Operative NextGen course](https://aka.ms/agent-academy/operative-nextgen)
 - [Explore more on Agent Academy](https://aka.ms/agent-academy)
 - [Learn more with April](https://learnwithapril.com)
