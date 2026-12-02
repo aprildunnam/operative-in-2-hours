@@ -45,7 +45,7 @@ VitePress uses `/operative-in-2-hours/` as its base path. GitHub Actions builds 
 
 ## Supporting material
 
-[Troubleshooting](docs/troubleshooting.md) · [Optional practice](docs/extensions.md)
+[Troubleshooting](docs/troubleshooting.md) · [Continue with Agent Academy](docs/extensions.md)
 
 ESPC styling follows the supplied speaker template. The deck is not modified or republished. Microsoft-derived materials retain the [MIT license](LICENSE); event branding is excluded.
 

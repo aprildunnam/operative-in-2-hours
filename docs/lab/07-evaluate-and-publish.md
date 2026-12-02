@@ -115,7 +115,7 @@ You got hands-on with the **Microsoft Copilot Harness**: built a **multi-agent s
 
 The hiring scenario is one example. Take the same orchestrator, specialist, skill, tool, and evaluation patterns into your own scenarios.
 
-Continue with [Agent Academy and optional exercises](../extensions) or follow the [cleanup guidance](../extensions#cleanup) if you are finished with the environment.
+[Continue with Agent Academy](../extensions) or follow the [cleanup guidance](../troubleshooting#cleanup) if you are finished with the environment.
 
 ## Keep learning {#keep-learning}
 

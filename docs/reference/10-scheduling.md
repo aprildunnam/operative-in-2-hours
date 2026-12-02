@@ -112,6 +112,6 @@ Use the **Interview Agent's own Preview**, not a delegated calendar call, so any
 
 You used the specialist to prepare questions and supervise an internal test booking.
 
-After the exercise, cancel the **specific ESPC26 test meeting** through your normal calendar process so attendees receive the cancellation. Retain the environment if continuing the course; otherwise follow the [cleanup guidance](../extensions#cleanup).
+After the exercise, cancel the **specific ESPC26 test meeting** through your normal calendar process so attendees receive the cancellation. Retain the environment if continuing the course; otherwise follow the [cleanup guidance](../troubleshooting#cleanup).
 
-Continue with [Agent Academy and optional exercises](../extensions) for the builder-agent experience, full evaluations, safety configuration, workflows, and monitoring.
+Continue with [Agent Academy](../extensions) for the builder-agent experience, full evaluations, safety configuration, workflows, and monitoring.

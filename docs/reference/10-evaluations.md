@@ -32,4 +32,4 @@ Next we will add a scheduling case to the saved evaluation set, so the agent's s
 
    ![The five-case evaluation passing every case](../public/images/m10-10-4-3-scheduling-evaluation-green.png)
 
-**[Back to optional exercises →](../extensions#illustrated-references)**
+**[Continue with Agent Academy →](../extensions)**

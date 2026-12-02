@@ -308,4 +308,4 @@ Use **Evaluate** to compare saved cases before release. Use **Monitor** to inspe
 
 1. Set the **Time range**, choose the **Started by** filter when available, and select **See all** to inspect the available sessions. New activity can take up to 30 minutes to appear. If sessions are available, select **Download Sessions**, choose the UTC date range containing the conversation, then filter **ChatTranscript** by a reported record number (R#####, C#####, or A#####), or use **SessionId** to identify it.
 
-**[Back to optional exercises →](../extensions#illustrated-references)**
+**[Continue with Agent Academy →](../extensions)**

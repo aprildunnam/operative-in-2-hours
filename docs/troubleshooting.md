@@ -41,3 +41,14 @@ Start with the **environment picker**. Copilot Studio, Solutions, the connection
 ## What to report
 
 Give the facilitator the chapter, environment name, failing action, exact error text, relevant import job or tool-call status, and which rows actually exist. **Never share passwords, tokens, real resumes, or sensitive tenant screenshots in a public GitHub issue.**
+
+## Leave your environment tidy {#cleanup}
+
+Keep the environment if you plan to continue Agent Academy. Otherwise, follow your organization's retention policy:
+
+1. Identify the exact test records you created by their real numbers.
+1. In Hiring Hub, remove only your test Job Applications, then test Resumes, then test Candidates, respecting relationship constraints.
+1. If retiring the agents, locate **your workshop Hiring Agent and Interview Agent** and use their delete commands only after confirming you no longer need them.
+1. Remove workshop-only connections only if no other app or agent uses them.
+
+Do not delete a shared environment, bulk-remove other people's records, or delete the Operative solution casually: removing an unmanaged solution is not a reliable way to remove all its components or data. Ask your environment administrator if full teardown is needed.
