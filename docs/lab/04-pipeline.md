@@ -89,10 +89,18 @@ The original screenshots sometimes show two applications. This workshop creates 
 
     ![Agent Academy: confirmed application result; the original creates two, while this workshop creates one](../public/images/m05-5-5-4-build-12-jobapp-result.png)
 
-**Checkpoint:** you have the actual **A#####** for Avery's Developer application and its **J####** role number. Use the application number in the document chapter and keep the role number for the optional evaluation lab.
+**Checkpoint:** you have the actual **A#####** for Avery's Developer application and its **J####** role number. Keep these for the optional document-generation and evaluation labs.
+
+## Workshop complete {#workshop-complete}
+
+You got hands-on with the **Microsoft Copilot Harness**, built a **multi-agent system**, and extended it with **skills and MCP integration** to work with live data and create a confirmed application.
+
+If you have time, try either optional lab now or return after the workshop. Document generation is not required for evaluation and publishing.
 
 <div class="lab-actions">
 
-[Continue: Generate the interview-prep document →](./06-document)
+[Optional: Generate the interview-prep document →](./06-document)
+
+[Optional: Evaluate and publish →](./07-evaluate-and-publish)
 
 </div>

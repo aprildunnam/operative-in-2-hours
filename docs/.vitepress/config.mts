@@ -24,13 +24,13 @@ export default defineConfig({
           { text: '2. Create the agent · 8 min', link: '/lab/02-agent' },
           { text: '3. Skills & live data · 12 min', link: '/lab/03-skills-and-data' },
           { text: '4. Connected specialist · 15 min', link: '/lab/04-connected-agent' },
-          { text: '5. Intake, match & apply · 20 min', link: '/lab/04-pipeline' },
-          { text: '6. Generate the document · 10 min', link: '/lab/06-document' }
+          { text: '5. Intake, match & apply · 20 min', link: '/lab/04-pipeline' }
         ]
       },
       {
         text: 'Optional labs',
         items: [
+          { text: '6. Generate the document · 10 min', link: '/lab/06-document' },
           { text: 'Evaluate & publish · 15 min', link: '/lab/07-evaluate-and-publish' },
           { text: 'More practice & Agent Academy', link: '/extensions' },
           { text: 'Record checks', link: '/lab/05-verify' }

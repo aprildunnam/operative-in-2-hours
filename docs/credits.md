@@ -27,7 +27,7 @@ The upstream repository is [microsoft/agent-academy](https://github.com/microsof
 
 ## Adaptation notes {#adaptation-notes}
 
-The six workshop chapters draw on **Modules 1, 2, 3, 5, and 6**, with **Module 11** available as an optional evaluation and publishing lab. Attendees import the solution and data, create both agents, and install the reference Python skill. The optional lab adds a two-case release evaluation set.
+The five core workshop chapters draw on **Modules 1, 2, 3, and 5**, with **Modules 6 and 11** available as optional document-generation and evaluation and publishing labs. Attendees import the solution and data and create both agents. Optional Lab 6 installs the reference Python skill; the optional evaluation lab adds a two-case release evaluation set.
 
 The text procedures add explicit handling for ambiguous identity, failed or timed-out writes, generated-number reads, invalid criteria weights, and application relationships. Matching uses the sample roles' **Active** status. Fictional-use, privacy, fairness, untrusted-content, and human-confirmation boundaries apply throughout.
 

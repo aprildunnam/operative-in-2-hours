@@ -15,8 +15,8 @@ Use these files as directed in the lab.
 | [resume-intake instructions](/downloads/resume-intake.txt) | Paste into the skill's Instructions field |
 | [role-matching instructions](/downloads/role-matching.txt) | Paste into the skill's Instructions field |
 | [application-handling instructions](/downloads/application-handling.txt) | Paste into the skill's Instructions field |
-| [interview-prep-document-skill.zip](/downloads/interview-prep-document-skill.zip) | Upload this unchanged reference ZIP as a skill in Chapter 6 |
-| [Document-routing instructions](/downloads/document-routing.txt) | Append to the Hiring Agent's Instructions |
+| [interview-prep-document-skill.zip](/downloads/interview-prep-document-skill.zip) | Upload this unchanged reference ZIP as a skill in optional Lab 6 |
+| [Document-routing instructions](/downloads/document-routing.txt) | Append to the Hiring Agent's Instructions in optional Lab 6 |
 | [Release instructions](/downloads/release-instructions.txt) | For the optional Evaluate and publish lab |
 | [Reference input JSON](/downloads/interview_input.sample.json) | Optional code-learning example, not your actual application data |
 | <a href="/operative-in-2-hours/downloads/interview_prep.sample.docx" download>Reference Word document</a> | Optional example, not proof of your generated result |
@@ -26,7 +26,3 @@ The `.txt` files are **field contents**, not uploadable skill bundles. For the t
 The solution contains the data model and app, **not** a ready-built Hiring Agent, its skills, sample rows, or connections. You create those during the workshop.
 
 Microsoft assets are pinned to the revision in [Credits](./credits), rather than downloaded from a moving `main` branch on the day. The CSVs are unmodified; their role close dates may be in the past. This workshop uses **Active** status, not close date, to select sample roles. Never change business data silently to make a demonstration work.
-
-## Screenshot convention
-
-Original Agent Academy images appear alongside the matching steps and [optional walkthroughs](./extensions#illustrated-references). Examples may show different prompts, capabilities, or record counts; follow the workshop text and captions. These are source reference images, not captures of your tenant. Preview interfaces and labels can change. If the UI differs, use the expected result and [troubleshooting](./troubleshooting).

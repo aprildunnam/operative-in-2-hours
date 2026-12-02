@@ -1,11 +1,11 @@
 ---
 next: false
 ---
-# 6. Generate the interview-prep document
+# 6. Optional: Generate the interview-prep document
 
-<div class="timebox">10 minutes · Lab clock 80–90 · Source Module 06</div>
+<div class="timebox">Optional · 10 minutes · Source Module 06</div>
 
-Install Agent Academy's **interview-prep document skill** and use it to create a Word document from your saved application.
+The core workshop is complete after Chapter 5. Continue here if you have time or return after the workshop. Install Agent Academy's **interview-prep document skill** and use it to create a Word document from your saved application.
 
 The model prepares grounded content; bundled Python controls the Word document's layout. No local Python installation is needed.
 
@@ -47,11 +47,11 @@ The model prepares grounded content; bundled Python controls the Word document's
 
 **Checkpoint:** a real, downloadable Word document for your **A#####**. If the skill or `python-docx` is unavailable, report the failure; do not substitute a generic chat answer or try a network package install.
 
-## Workshop complete {#workshop-complete}
+## Optional lab complete {#workshop-complete}
 
 You got hands-on with the **Microsoft Copilot Harness**, built a **multi-agent system**, and extended it with **skills and MCP integration** to work with live data and generate a document.
 
-If you have time, try the optional lab.
+If you have time, try the optional evaluation and publishing lab.
 
 <div class="lab-actions">
 

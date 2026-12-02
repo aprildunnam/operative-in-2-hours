@@ -2,7 +2,7 @@
 
 ## Workshop goal {#workshop-goal}
 
-Lead with **hands-on experience of the Microsoft Copilot Harness in Copilot Studio**. Participants build a multi-agent system to see how specialist agents, skills, and MCP integration work together, with an optional evaluation and publishing lab. The hiring scenario is the learning vehicle, not the main learning objective.
+Lead with **hands-on experience of the Microsoft Copilot Harness in Copilot Studio**. Participants build a multi-agent system to see how specialist agents, skills, and MCP integration work together, with optional document-generation and evaluation and publishing labs. The hiring scenario is the learning vehicle, not the main learning objective.
 
 Connect each milestone to a reusable capability: the harness orchestrates and delegates; skills provide focused procedures and code-backed document generation; MCP tools connect agents to live data and actions; evaluations and traces help verify actual behavior. Close by reinforcing how participants can apply these building blocks to their own scenarios.
 
@@ -16,7 +16,7 @@ Connect each milestone to a reusable capability: the harness orchestrates and de
 | 43–55 | 33–45 | Intake skill and restricted User Dataverse connection |
 | 55–70 | 45–60 | Build, publish, and connect the specialist; generate a briefing |
 | 70–90 | 60–80 | Avery intake, matching, and a confirmed Developer application |
-| 90–100 | 80–90 | Install the document skill, append routing, generate/open the Word pack |
+| 90–100 | — | Optional: install the document skill, append routing, generate/open the Word pack, or use the time for practice and questions |
 | 100–115 | — | Optional: evaluate and publish, or use the time for practice and questions |
 | 115–120 | — | Connect the capabilities to participants' own scenarios; questions and Keep learning links |
 
@@ -24,7 +24,7 @@ Timings are estimates. Rehearse the full sequence in a representative environmen
 
 ## Optional evaluation and publication {#evaluation-and-publication}
 
-The workshop is complete after Chapter 6. The optional [Evaluate and publish](./lab/07-evaluate-and-publish) lab creates `ESPC release checks` from scratch with **two cases**:
+The workshop is complete after Chapter 5. Both [Lab 6: Generate the document](./lab/06-document) and [Evaluate and publish](./lab/07-evaluate-and-publish) are optional; evaluation and publishing do not require Lab 6. The evaluation lab creates `ESPC release checks` from scratch with **two cases**:
 
 | Case | Expected evidence |
 | --- | --- |
@@ -41,11 +41,11 @@ The optional lab ends with **publication in Copilot Studio**, not a claim that t
 
 ## Dependency decisions {#dependencies}
 
-The workshop uses **Modules 1, 2, 3, 5, and 6**, with **Module 11 optional**. Evaluation and Studio publication operate on the agents and data already built; they do not depend on the email-intake workflows or Work IQ. No second mailbox is needed for the workshop.
+The core workshop uses **Modules 1, 2, 3, and 5**, with **Modules 6 and 11 optional**. Evaluation and Studio publication operate on the agents and data already built; they do not depend on document generation, the email-intake workflows, or Work IQ. No second mailbox is needed for the workshop.
 
 The specialist still needs its **Maker-authenticated, three-action read-only Dataverse connection**, the connect toggle, and successful publication in Chapter 4 so the Hiring Agent can connect to it. Making the Hiring Agent's release lab optional does not change this requirement. Reads inherit the maker identity's data privileges. Keep the controlled environment and avoid broad sharing.
 
-The document chapter uses Agent Academy's supplied reference ZIP. The model prepares grounded content and bundled Python controls layout. This is installation and use of a code-backed skill, not Python authoring.
+The optional document chapter uses Agent Academy's supplied reference ZIP. The model prepares grounded content and bundled Python controls layout. This is installation and use of a code-backed skill, not Python authoring.
 
 ## Recovery plan {#recovery-plan}
 
@@ -62,7 +62,7 @@ The document chapter uses Agent Academy's supplied reference ZIP. The model prep
 
 ## Rehearsal {#rehearsal-and-release-gate}
 
-Run the participant path once in a fresh representative environment. Verify the imports and seed relationships, both agent configurations, a real delegated briefing, confirmed application, and downloadable document. When offering the optional lab, also create the two-case evaluation set, inspect the actual read trace, and publish.
+Run the participant path once in a fresh representative environment. Verify the imports and seed relationships, both agent configurations, a real delegated briefing, and confirmed application. When offering optional Lab 6, also generate and open the downloadable document. When offering the evaluation lab, create the two-case evaluation set, inspect the actual read trace, and publish.
 
 Allow each evaluation case a minute or two plus setup time; failures or retries can exceed the final slot. A two-case demonstration is not a production-readiness assessment. Extend the evaluation suite and governance before real use.
 

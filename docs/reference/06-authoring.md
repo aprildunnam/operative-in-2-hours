@@ -2,7 +2,7 @@
 
 <div class="timebox">Optional · Outside the core workshop</div>
 
-The [core document chapter](../lab/06-document) uses the supplied reference ZIP. The full builder workflow below is extra learning, not required preparation. It creates a **third agent**, Skill Builder, and consumes additional credits/time.
+The [optional document chapter](../lab/06-document) uses the supplied reference ZIP. The full builder workflow below is extra learning, not required preparation. It creates a **third agent**, Skill Builder, and consumes additional credits/time.
 
 These are source procedures, not new runtime validation evidence. Review and test generated code before use. The original source includes the [full layout and package explanation](https://microsoft.github.io/agent-academy/operative-nextgen/06-document-skill/#the-document-template). After authoring, compare your package with the reference; do not replace the working core skill without reviewing the differences.
 
