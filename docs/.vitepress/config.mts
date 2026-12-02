@@ -31,8 +31,7 @@ export default defineConfig({
         items: [
           { text: '6. Generate the document · 10 min', link: '/lab/06-document' },
           { text: 'Evaluate & publish · 15 min', link: '/lab/07-evaluate-and-publish' },
-          { text: 'More practice & Agent Academy', link: '/extensions' },
-          { text: 'Record checks', link: '/lab/05-verify' }
+          { text: 'More practice & Agent Academy', link: '/extensions' }
         ]
       },
       {

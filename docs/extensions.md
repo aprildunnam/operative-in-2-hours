@@ -15,7 +15,7 @@ Explore these optional exercises after completing the workshop.
 
 ### Two-file intake {#two-file-intake}
 
-The clean core leaves one Avery Candidate and **one Resume**. Record your own starting counts, especially if you also ran the [optional repeat-intake check](./lab/05-verify#check-deduplication).
+The clean core leaves one Avery Candidate and **one Resume**. Record your own starting counts, especially if you have already repeated intake.
 
 1. Download the [Taylor Testperson PDF](/downloads/TAYLOR%20TESTPERSON%20(FICTITIOUS).pdf).
 1. Start a new **Preview** chat.
@@ -33,7 +33,7 @@ The clean core leaves one Avery Candidate and **one Resume**. Record your own st
 
     ![Agent Academy reference: sequential intake reports Avery reused and Taylor created](./public/images/m05-5-2-5-multifile-dedup.png)
 
-1. In Hiring Hub, verify the linked records. Starting from the clean core baseline, you should now have **two Candidates and three Resumes**. Running the optional repeat-intake check first adds a fourth Resume, as shown in the source image.
+1. In Hiring Hub, verify the linked records. Starting from the clean core baseline, you should now have **two Candidates and three Resumes**. The source image shows four Resumes because it includes an earlier repeated intake; compare against your own starting counts.
 
     ![Agent Academy reference: four Resume rows after the two-file intake](./public/images/m05-5-2-6-two-file-intake-grid.png)
 
@@ -210,7 +210,6 @@ Continue with these illustrated procedures.
 | Walkthrough | Extra work |
 | --- | --- |
 | [Evaluate and publish](./lab/07-evaluate-and-publish) | Optional two-case release evaluation, trace inspection, and Studio publication |
-| [Optional record and scope checks](./lab/05-verify) | Scope/refusal, live reads, manual record verification, repeat intake, and not-found handling |
 | [Connected-agent reference](./reference/03-specialist) | Extra routing probes and the specialist's saved baseline |
 | [Document-authoring reference](./reference/06-authoring) | Full builder-agent authoring, second document/layout comparison, publication, and document regression |
 | [Channels and monitoring](./reference/11-channels-and-monitoring#publish-to-a-channel) | Install in Teams or Microsoft 365 Copilot, manage sharing, and inspect published sessions |
@@ -231,3 +230,14 @@ Continue with these illustrated procedures.
 | [11 · Publish and monitor](https://microsoft.github.io/agent-academy/operative-nextgen/11-publish-and-monitor/) | Extend evaluations, install the agent in a channel, and monitor published sessions. |
 
 When rejoining the original course, reconcile your workshop instructions, active-role rule, existing records, and single-application baseline with its mission checkpoints. Follow the original requirements to earn the [full Operative badge](https://microsoft.github.io/agent-academy/operative-nextgen/course-completion-badges-operative/).
+
+## Leave your environment tidy {#cleanup}
+
+Keep the environment if you plan to continue Agent Academy. Otherwise, follow your organization's retention policy:
+
+1. Identify the exact test records you created by their real numbers.
+1. In Hiring Hub, remove only your test Job Applications, then test Resumes, then test Candidates, respecting relationship constraints.
+1. If retiring the agents, locate **your workshop Hiring Agent and Interview Agent** and use their delete commands only after confirming you no longer need them.
+1. Remove workshop-only connections only if no other app or agent uses them.
+
+Do not delete a shared environment, bulk-remove other people's records, or delete the Operative solution casually: removing an unmanaged solution is not a reliable way to remove all its components or data. Ask your environment administrator if full teardown is needed.
