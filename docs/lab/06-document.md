@@ -23,7 +23,7 @@ The model prepares grounded content; bundled Python controls the Word document's
 
     ![Agent Academy: four installed skills](../public/images/m06-6-2-3-document-skill-added.png)
 
-1. Append the following to the Hiring Agent's existing **Instructions**, then **Save**. Preserve the earlier intake/confirmation rules and the connected specialist's description.
+1. Append the following to the Hiring Agent's existing **Instructions** ([download text](/downloads/document-routing.txt)), then **Save**. Preserve the earlier intake/confirmation rules and the connected specialist's description.
 
     <<< @/public/downloads/document-routing.txt
 
@@ -46,6 +46,8 @@ The model prepares grounded content; bundled Python controls the Word document's
     ![Agent Academy: interview preparation document open in Word](../public/images/m06-6-3-3-document-structure-verified.png)
 
 **Checkpoint:** a real, downloadable Word document for your **A#####**. If the skill or `python-docx` is unavailable, report the failure; do not substitute a generic chat answer or try a network package install.
+
+For optional code-learning examples, download the [reference input JSON](/downloads/interview_input.sample.json) and <a href="/operative-in-2-hours/downloads/interview_prep.sample.docx" download>reference Word document</a>. These examples are not your actual application data or proof of your generated result.
 
 ## Optional lab complete {#workshop-complete}
 

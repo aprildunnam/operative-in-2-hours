@@ -12,7 +12,6 @@ export default defineConfig({
     search: { provider: 'local' },
     nav: [
       { text: 'Start lab', link: '/lab/01-foundation' },
-      { text: 'Downloads', link: '/downloads' },
       { text: 'Agent Academy ↗', link: 'https://microsoft.github.io/agent-academy/operative-nextgen/' }
     ],
     sidebar: [
@@ -37,9 +36,8 @@ export default defineConfig({
         ]
       },
       {
-        text: 'Field kit',
+        text: 'Resources',
         items: [
-          { text: 'Downloads', link: '/downloads' },
           { text: 'Troubleshooting', link: '/troubleshooting' },
           { text: 'Facilitator guide', link: '/facilitator' },
           { text: 'Credits & provenance', link: '/credits' }

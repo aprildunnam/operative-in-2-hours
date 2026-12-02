@@ -35,7 +35,7 @@ The original screenshots sometimes show two applications. This workshop creates 
 
     ![Agent Academy: role-matching name and description](../public/images/m05-5-4-2-role-matching-create.png)
 
-1. Copy and paste the following as the skill's **Instructions**,
+1. Copy and paste the following as the skill's **Instructions** ([download text](/downloads/role-matching.txt)):
 
     <<< @/public/downloads/role-matching.txt
 
@@ -68,7 +68,7 @@ The original screenshots sometimes show two applications. This workshop creates 
 
     ![Agent Academy: application-handling name and description](../public/images/m05-5-5-1-application-handling-create.png)
 
-1. Copy and paste the following as the skill's **Instructions**,
+1. Copy and paste the following as the skill's **Instructions** ([download text](/downloads/application-handling.txt)):
 
     <<< @/public/downloads/application-handling.txt
 

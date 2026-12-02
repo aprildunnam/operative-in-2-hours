@@ -24,7 +24,7 @@ Original screenshots show the source course's wording. **Paste the workshop text
 
     ![Agent Academy: Hiring Agent name](../public/images/m01-1-3-3-hiring-agent-named.png)
 
-1. Copy and paste the following as the **Instructions**,
+1. Copy and paste the following as the **Instructions** ([download text](/downloads/agent-instructions.txt)):
 
     <<< @/public/downloads/agent-instructions.txt
 

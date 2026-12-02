@@ -25,7 +25,7 @@ Continue here if you have time or return after the workshop. Create a reusable e
 
     ![Agent Academy: versioned greeting and suggested prompt; use the workshop wording above](../public/images/m11-11-3-2-greeting-prompts.png)
 
-1. Close **Settings**. Append the following to the Hiring Agent's existing **Instructions**, then **Save**. Preserve all earlier instructions, including the document-routing rules if you completed optional Lab 6.
+1. Close **Settings**. Append the following to the Hiring Agent's existing **Instructions** ([download text](/downloads/release-instructions.txt)), then **Save**. Preserve all earlier instructions, including the document-routing rules if you completed optional Lab 6.
 
     <<< @/public/downloads/release-instructions.txt
 

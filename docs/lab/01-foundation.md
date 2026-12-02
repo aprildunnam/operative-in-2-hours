@@ -9,7 +9,7 @@ next:
 
 Import the solution and load the sample roles and evaluation criteria into Hiring Hub.
 
-Use your assigned **non-production Dataverse environment**.
+Use your Dataverse developer environment.
 
 ## Import and publish {#import-and-publish}
 
@@ -49,7 +49,9 @@ Use your assigned **non-production Dataverse environment**.
 
     ![Agent Academy: Publish all customizations](../public/images/m01-1-1-9-customizations-published.png)
 
-Download both CSVs and Avery's resume from the [field kit](../downloads) while the solution imports. If the import is still running or has failed at lab minute **12**, ask the facilitator; do not start a duplicate import.
+Download [job-roles.csv](/downloads/job-roles.csv), [evaluation-criteria.csv](/downloads/evaluation-criteria.csv), and [Avery's fictional resume](/downloads/AVERY%20EXAMPLE%20(FICTITIOUS).pdf) while the solution imports. If the import is still running or has failed at lab minute **12**, ask the facilitator; do not start a duplicate import.
+
+The CSVs are unmodified; their role close dates may be in the past. This workshop uses **Active** status, not close date, to select sample roles. Never change business data silently to make a demonstration work. Microsoft assets are pinned to the revision in [Credits](../credits).
 
 ## Load the sample data {#load-sample-data}
 

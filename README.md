@@ -25,7 +25,7 @@ This ESPC26 workshop uses a fictional hiring scenario to explore those building 
 | [6. Generate the document](docs/lab/06-document.md) | 6 |
 | [Evaluate and publish](docs/lab/07-evaluate-and-publish.md) | 11 |
 
-Each numbered workshop step includes an original source screenshot. The [field kit](docs/downloads.md) contains the solution, sample data, text procedures, and Agent Academy's reference document-skill ZIP.
+Each numbered workshop step includes an original source screenshot. Downloads and instruction text are provided directly in the relevant labs.
 
 ## Run locally
 
